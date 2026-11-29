@@ -6,13 +6,13 @@
     {
      "name": "Landers2K",
      "score": 22992,
-     "level": 19,
+     "level": 20,
      "prestige": 2
     },
     {
-     "name": "Ophé la bg",
+     "name": "La plus bg☀️",
      "score": 17043,
-     "level": 29,
+     "level": 30,
      "prestige": 2
     },
     {
@@ -66,15 +66,15 @@
    ],
    "week": [
     {
-     "name": "Ophé la bg",
+     "name": "La plus bg☀️",
      "score": 7295,
-     "level": 29,
+     "level": 30,
      "prestige": 2
     },
     {
      "name": "Landers2K",
      "score": 2567,
-     "level": 19,
+     "level": 20,
      "prestige": 2
     },
     {
@@ -106,9 +106,9 @@
   "rain": {
    "all": [
     {
-     "name": "Ophé la bg",
+     "name": "La plus bg☀️",
      "score": 20548,
-     "level": 29,
+     "level": 30,
      "prestige": 2
     },
     {
@@ -126,7 +126,7 @@
     {
      "name": "Landers2K",
      "score": 11083,
-     "level": 19,
+     "level": 20,
      "prestige": 2
     },
     {
@@ -168,9 +168,9 @@
    ],
    "week": [
     {
-     "name": "Ophé la bg",
+     "name": "La plus bg☀️",
      "score": 20548,
-     "level": 29,
+     "level": 30,
      "prestige": 2
     },
     {
@@ -188,7 +188,7 @@
     {
      "name": "Landers2K",
      "score": 7419,
-     "level": 19,
+     "level": 20,
      "prestige": 2
     },
     {
@@ -234,7 +234,7 @@
     {
      "name": "Landers2K",
      "score": 5190,
-     "level": 19,
+     "level": 20,
      "prestige": 2
     },
     {
@@ -242,6 +242,12 @@
      "score": 5184,
      "level": 20,
      "prestige": 5
+    },
+    {
+     "name": "La plus bg☀️",
+     "score": 5029,
+     "level": 30,
+     "prestige": 2
     },
     {
      "name": "bosnawi18",
@@ -254,12 +260,6 @@
      "score": 4767,
      "level": 13,
      "prestige": 0
-    },
-    {
-     "name": "Ophé la bg",
-     "score": 4607,
-     "level": 29,
-     "prestige": 2
     },
     {
      "name": "Babulior",
@@ -294,15 +294,15 @@
    ],
    "week": [
     {
-     "name": "Landers2K",
-     "score": 4768,
-     "level": 19,
+     "name": "La plus bg☀️",
+     "score": 5029,
+     "level": 30,
      "prestige": 2
     },
     {
-     "name": "Ophé la bg",
-     "score": 4562,
-     "level": 29,
+     "name": "Landers2K",
+     "score": 4768,
+     "level": 20,
      "prestige": 2
     },
     {
@@ -346,6 +346,12 @@
   "fusion": {
    "all": [
     {
+     "name": "La plus bg☀️",
+     "score": 5154,
+     "level": 30,
+     "prestige": 2
+    },
+    {
      "name": "Tony",
      "score": 4486,
      "level": 24,
@@ -358,15 +364,9 @@
      "prestige": 0
     },
     {
-     "name": "Ophé la bg",
-     "score": 3829,
-     "level": 29,
-     "prestige": 2
-    },
-    {
      "name": "Landers2K",
      "score": 3272,
-     "level": 19,
+     "level": 20,
      "prestige": 2
     },
     {
@@ -408,21 +408,21 @@
    ],
    "week": [
     {
+     "name": "La plus bg☀️",
+     "score": 5154,
+     "level": 30,
+     "prestige": 2
+    },
+    {
      "name": "Manu",
      "score": 4427,
      "level": 23,
      "prestige": 0
     },
     {
-     "name": "Ophé la bg",
-     "score": 3370,
-     "level": 29,
-     "prestige": 2
-    },
-    {
      "name": "Landers2K",
-     "score": 2223,
-     "level": 19,
+     "score": 2356,
+     "level": 20,
      "prestige": 2
     },
     {
@@ -465,5 +465,5 @@
   }
  },
  "boss": null,
- "updated": "2026-11-28T19:56+01:00"
+ "updated": "2026-11-29T01:37+01:00"
 }
