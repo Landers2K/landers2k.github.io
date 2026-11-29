@@ -12,7 +12,7 @@
     {
      "name": "La plus bg☀️",
      "score": 17043,
-     "level": 30,
+     "level": 33,
      "prestige": 2
     },
     {
@@ -68,7 +68,7 @@
     {
      "name": "La plus bg☀️",
      "score": 7295,
-     "level": 30,
+     "level": 33,
      "prestige": 2
     },
     {
@@ -100,6 +100,12 @@
      "score": 182,
      "level": 3,
      "prestige": 0
+    },
+    {
+     "name": "Tutkun  uras",
+     "score": 24,
+     "level": 2,
+     "prestige": 0
     }
    ]
   },
@@ -108,7 +114,7 @@
     {
      "name": "La plus bg☀️",
      "score": 20548,
-     "level": 30,
+     "level": 33,
      "prestige": 2
     },
     {
@@ -170,7 +176,7 @@
     {
      "name": "La plus bg☀️",
      "score": 20548,
-     "level": 30,
+     "level": 33,
      "prestige": 2
     },
     {
@@ -222,9 +228,9 @@
      "prestige": 0
     },
     {
-     "name": "JOUEUR6340",
-     "score": 381,
-     "level": 3,
+     "name": "Tutkun  uras",
+     "score": 508,
+     "level": 2,
      "prestige": 0
     }
    ]
@@ -246,7 +252,7 @@
     {
      "name": "La plus bg☀️",
      "score": 5029,
-     "level": 30,
+     "level": 33,
      "prestige": 2
     },
     {
@@ -296,7 +302,7 @@
     {
      "name": "La plus bg☀️",
      "score": 5029,
-     "level": 30,
+     "level": 33,
      "prestige": 2
     },
     {
@@ -336,6 +342,12 @@
      "prestige": 0
     },
     {
+     "name": "Davut",
+     "score": 1029,
+     "level": 6,
+     "prestige": 0
+    },
+    {
      "name": "JOUEUR8604",
      "score": 550,
      "level": 3,
@@ -348,19 +360,19 @@
     {
      "name": "La plus bg☀️",
      "score": 5154,
-     "level": 30,
+     "level": 33,
      "prestige": 2
+    },
+    {
+     "name": "Manu",
+     "score": 4500,
+     "level": 24,
+     "prestige": 0
     },
     {
      "name": "Tony",
      "score": 4486,
      "level": 24,
-     "prestige": 0
-    },
-    {
-     "name": "Manu",
-     "score": 4427,
-     "level": 23,
      "prestige": 0
     },
     {
@@ -410,13 +422,13 @@
     {
      "name": "La plus bg☀️",
      "score": 5154,
-     "level": 30,
+     "level": 33,
      "prestige": 2
     },
     {
      "name": "Manu",
-     "score": 4427,
-     "level": 23,
+     "score": 4500,
+     "level": 24,
      "prestige": 0
     },
     {
@@ -429,6 +441,12 @@
      "name": "Yuraka",
      "score": 2153,
      "level": 19,
+     "prestige": 0
+    },
+    {
+     "name": "Davut",
+     "score": 1277,
+     "level": 6,
      "prestige": 0
     },
     {
@@ -465,5 +483,5 @@
   }
  },
  "boss": null,
- "updated": "2026-11-29T01:37+01:00"
+ "updated": "2026-11-29T18:50+01:00"
 }
