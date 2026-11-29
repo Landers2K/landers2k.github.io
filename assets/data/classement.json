@@ -366,7 +366,7 @@
     {
      "name": "Manu",
      "score": 4500,
-     "level": 24,
+     "level": 25,
      "prestige": 0
     },
     {
@@ -428,7 +428,7 @@
     {
      "name": "Manu",
      "score": 4500,
-     "level": 24,
+     "level": 25,
      "prestige": 0
     },
     {
@@ -483,5 +483,5 @@
   }
  },
  "boss": null,
- "updated": "2026-11-29T18:50+01:00"
+ "updated": "2026-11-29T22:13+01:00"
 }
