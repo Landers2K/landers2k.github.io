@@ -30,6 +30,7 @@ boss = cut(jeu, "    <!-- ===================== Les boss ===================== -
 season_pass = cut(jeu, "    <!-- ===================== Pass de saison ===================== -->", "    </section>\n")
 live_rank = cut(jeu, "    <!-- ===================== Classement en direct ===================== -->", "    </section>\n")
 skins = cut(jeu, "    <!-- ===================== Skins à débloquer ===================== -->", "    </section>\n")
+studio = cut(jeu, "    <!-- ===================== Le studio ===================== -->", "    </section>\n")
 stats = cut(jeu, "    <!-- Chiffres du jeu (fiche App Store) -->", "    </section>\n")
 download = cut(jeu, "    <!-- Téléchargement -->", "    </section>\n")
 
@@ -166,6 +167,7 @@ subnav = """    <!-- ===================== Sommaire du jeu =====================
         <a class="subnav-link" href="#skins">Skins</a>
         <a class="subnav-link" href="#classement">Classement</a>
         <a class="subnav-link" href="#progression">Progression</a>
+        <a class="subnav-link" href="#studio">Studio</a>
         <a class="subnav-link" href="#codes">Codes</a>
         <a class="subnav-link" href="#faq">FAQ</a>
         <a class="subnav-link subnav-cta" href="#telecharger">Télécharger</a>
@@ -174,7 +176,7 @@ subnav = """    <!-- ===================== Sommaire du jeu =====================
 
 """
 
-main = '  <main id="main">\n' + game + "\n" + subnav + news + cubes + modes + "\n" + boss + season_pass + skins + live_rank + progress + "\n" + stats + "\n" + codes + faq + download + "  </main>"
+main = '  <main id="main">\n' + game + "\n" + subnav + news + cubes + modes + "\n" + boss + season_pass + skins + live_rank + progress + "\n" + stats + "\n" + studio + codes + faq + download + "  </main>"
 main = absolute(main)
 
 # Données structurées pour Google (fiche d'application)

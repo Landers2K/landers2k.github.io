@@ -294,4 +294,16 @@ T = [
     ('>25 novembre 2026</time>', '>November 25, 2026</time>'),
     ("<p>Le Pass de saison change de décor chaque mois, la prévente prend les couleurs du pass suivant, et ta progression se synchronise entre ton iPhone et ton iPad avec le même compte.</p>",
      "<p>The Season Pass gets a new look every month, the presale shows the colors of the next pass, and your progress syncs between your iPhone and iPad with the same account.</p>"),
+    # ---- Le studio LNDRS Studio
+    ('<span>Un jeu <b>LNDRS Studio</b>, studio vérifié</span>', '<span>A <b>LNDRS Studio</b> game, verified studio</span>'),
+    ('<span>Sa propre <b>catégorie Twitch</b></span>', '<span>Its own <b>Twitch category</b></span>'),
+    ('<p class="kicker reveal">Le studio</p>', '<p class="kicker reveal">The studio</p>'),
+    ('LNDRS Studio.<br><span class="muted">Mon studio de jeux indé.</span>', 'LNDRS Studio.<br><span class="muted">My indie game studio.</span>'),
+    ('Don’t Tap Red est développé et édité par <strong>LNDRS Studio</strong>, mon studio de jeux vidéo indépendant, français, créé en octobre 2026. Un seul développeur, et une idée fixe&nbsp;: des jeux mobiles accessibles, nerveux et compétitifs.', 'Don’t Tap Red is developed and published by <strong>LNDRS Studio</strong>, my independent French video game studio, founded in October 2026. One developer, one goal: accessible, fast-paced and competitive mobile games.'),
+    ('alt="Logo de LNDRS Studio"', 'alt="LNDRS Studio logo"'),
+    ('<b>Studio vérifié</b><small>Fiche officielle certifiée sur IGDB, la base de données des jeux de Twitch</small>', '<b>Verified studio</b><small>Official, certified listing on IGDB, Twitch’s video game database</small>'),
+    ('<span class="studio-proof-go">Voir la fiche</span>', '<span class="studio-proof-go">See the listing</span>'),
+    ('<b>Sa propre catégorie Twitch</b><small>Don’t Tap Red a sa catégorie officielle&nbsp;: lance un live et choisis-la</small>', '<b>Its own Twitch category</b><small>Don’t Tap Red has its official category: go live and pick it</small>'),
+    ('<span class="studio-proof-go">Voir la catégorie</span>', '<span class="studio-proof-go">See the category</span>'),
+    ('<a class="subnav-link" href="#studio">Studio</a>', '<a class="subnav-link" href="#studio">Studio</a>'),
 ]
