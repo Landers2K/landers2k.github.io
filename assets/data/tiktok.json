@@ -3,13 +3,13 @@
   "followers": 6202,
   "likes": 78400,
   "recentVideos": 13,
-  "recentViews": 247638,
+  "recentViews": 247640,
   "bestViews": 94500,
   "latest": {
     "id": "7712871819161685281",
     "url": "https://www.tiktok.com/@landers2k/video/7712871819161685281",
     "description": "Ahaha mais ce jeu est incroyable ! Que des Easter Egg 👀 #Landers2K  #GTAVI  #pourtoiii  #fyp  #GTA6",
-    "plays": 551,
+    "plays": 552,
     "published": "2026-11-27",
     "cover": "assets/img/tiktok-latest.jpg"
   },
@@ -18,7 +18,7 @@
       "id": "7712871231292198183",
       "url": "https://www.tiktok.com/@landers2k/video/7712871231292198183",
       "description": "J’étais dans un putain de vaisseau spatial 🛸  #Landers2K  #GTAVI  #pourtoiii  #fyp  #GTA6",
-      "plays": 415,
+      "plays": 416,
       "published": "2026-11-27",
       "cover": "assets/img/tiktok/7712871231292198183.webp"
     },
@@ -64,8 +64,8 @@
     }
   ],
   "views": {
-    "7712871819161685281": 551,
-    "7712871231292198183": 415,
+    "7712871819161685281": 552,
+    "7712871231292198183": 416,
     "7712870826290400545": 6751,
     "7710481983146691872": 704,
     "7710481652413238561": 725,
@@ -79,5 +79,5 @@
     "7583012184209378582": 94500
   },
   "coverId": "7712871819161685281",
-  "updated": "2026-12-01T17:43:31+00:00"
+  "updated": "2026-12-01T18:13:25+00:00"
 }
