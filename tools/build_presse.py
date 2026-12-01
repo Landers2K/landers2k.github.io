@@ -17,6 +17,7 @@ FACTS = [
     ("Jeu", "Don’t Tap Red"),
     ("Développeur", "LNDRS Studio, le studio indépendant de Landers2K (France)"),
     ("Sortie", "21 octobre 2026 sur iPhone · 22 octobre 2026 sur Android · 11 novembre 2026 sur iPad et iPhone Duo (version 3.0.2)"),
+    ("Version actuelle", "3.1 (novembre 2026)"),
     ("Plateformes", "iPhone, iPhone Duo et iPad (App Store), téléphones et tablettes Android (Google Play)"),
     ("Prix", "Gratuit, achats intégrés facultatifs"),
     ("Langues", "Français et anglais"),
@@ -27,6 +28,7 @@ FACTS_EN = [
     ("Game", "Don't Tap Red"),
     ("Developer", "LNDRS Studio, Landers2K’s independent studio (France)"),
     ("Release date", "October 21, 2026 on iPhone · October 22, 2026 on Android · November 11, 2026 on iPad and iPhone Duo (version 3.0.2)"),
+    ("Current version", "3.1 (November 2026)"),
     ("Platforms", "iPhone, iPhone Duo and iPad (App Store), Android phones and tablets (Google Play)"),
     ("Price", "Free to play, optional in-app purchases"),
     ("Languages", "French and English"),
@@ -36,24 +38,25 @@ FACTS_EN = [
 SHORT_FR = "Don’t Tap Red est un jeu de réflexes gratuit sur iPhone, iPhone Duo, iPad et Android : tape les cubes bleus, enchaîne les combos… et ne touche jamais le rouge."
 LONG_FR = [
     "Tape le bleu, évite le rouge… facile ? Pas si vite ! Don’t Tap Red est un jeu de réflexes nerveux où chaque seconde compte. Les cubes bougent, accélèrent, se multiplient : garde ton sang-froid, enchaîne les bons cubes et surtout… ne touche jamais le rouge !",
-    "Cinq modes de jeu (Arcade, Rain, Chrono, Fusion et Événement), des boss géants que tous les joueurs attaquent ensemble à chaque saison, 50 niveaux puis des Prestiges, des classements mondiaux et entre amis, plus de 150 skins et des saisons qui transforment le jeu. Gratuit, avec achats intégrés facultatifs, en français et en anglais.",
+    "Cinq modes de jeu (Arcade, Rain, Chrono, Fusion et Événement), un boss géant à chaque saison que tous les joueurs attaquent ensemble pendant une semaine, un Pass de saison avec un nouveau thème chaque mois, 50 niveaux puis des Prestiges, des classements mondiaux et entre amis, 192 skins qui ont chacun leur animation dessinée, et des saisons qui transforment le jeu. Gratuit, avec achats intégrés facultatifs, en français et en anglais.",
 ]
 SHORT_EN = "Don't Tap Red is a free reflex game for iPhone, iPhone Duo, iPad and Android: tap the blue cubes, build your combo… and never touch the red one."
 LONG_EN = [
     "Tap the blue, avoid the red… easy? Not so fast! Don't Tap Red is a fast-paced reflex game where every second counts. Cubes move, speed up and multiply: keep your cool, chain the right cubes and above all… never touch the red one!",
-    "Five game modes (Arcade, Rain, Chrono, Fusion and Event), giant seasonal bosses that all players attack together, 50 levels followed by Prestige ranks, world and friends leaderboards, 150+ skins and seasons that transform the game. Free to play with optional in-app purchases, available in English and French.",
+    "Five game modes (Arcade, Rain, Chrono, Fusion and Event), a giant boss every season that all players fight together for a week, a Season Pass with a new theme every month, 50 levels followed by Prestige ranks, world and friends leaderboards, 192 skins each with its own hand-drawn animation, and seasons that transform the game. Free to play with optional in-app purchases, available in English and French.",
 ]
 FEATURES = [
     ("5 modes de jeu", "Arcade, Rain, Chrono, Fusion et Événement&nbsp;: des combos, des cubes qui tombent du ciel, 60&nbsp;secondes chrono, un tonneau où fusionner les cubes jusqu’au cube d’or, et des boss."),
-    ("Boss communautaires", "À chaque saison, un boss géant que tous les joueurs attaquent ensemble, en direct&nbsp;: Le Cube Noir, puis Le Cadeau Piégé en janvier."),
+    ("Boss communautaires", "À chaque saison, un boss géant que tous les joueurs attaquent ensemble pendant une semaine, en direct&nbsp;: Le Cube Noir en novembre, puis Le Cadeau Piégé du 4 au 10&nbsp;janvier 2027."),
+    ("Pass de saison", "Un nouveau pass chaque mois, avec son propre thème&nbsp;: Espace, Mythologie, Royaume de glace, Nouvel An chinois… 30&nbsp;niveaux, une piste gratuite et une piste Premium, 6&nbsp;skins dont un skin animé et des titres."),
     ("Niveaux et Prestiges", "50&nbsp;niveaux, puis des Prestiges avec emblèmes et skins exclusifs."),
     ("Classements et amis", "Mondial, de la semaine et du mois, avec des récompenses, et entre amis. Inviter un ami rapporte 100&nbsp;gems à chacun."),
-    ("Plus de 150 skins", "Néon, glace, lave, galaxie, diamant… chacun avec sa propre animation dessinée quand on touche un cube."),
+    ("192 skins", "Classiques, premium animés, Originals, de saison, de pass et de Prestige&nbsp;: néon, glace, lave, galaxie, diamant… chacun avec sa propre animation dessinée quand on touche un cube."),
     ("Missions et titres", "Missions du jour et de la semaine, plus de 50&nbsp;titres et un cadeau chaque jour."),
     ("Des saisons", "Halloween, Noël, Saint-Valentin, Pâques&nbsp;: skins et missions en édition limitée."),
     ("Parties rapides", "Quelques minutes suffisent&nbsp;: parfait pour une pause."),
 ]
-NEWS = "Nouveau dans la <b>version 3.1</b>&nbsp;: <b>chaque skin a sa propre animation dessinée</b> quand on touche un cube, plus de 150&nbsp;animations au total. Les effets de tap quittent la boutique STYLE et ceux qui en avaient acheté sont remboursés automatiquement. Depuis la 3.0.5, le Pass de saison change de décor chaque mois et la progression se synchronise entre iPhone et iPad. Toujours là&nbsp;: le mode <b>Fusion</b> (3.0.2), le jeu sur <b>iPad</b> et <b>iPhone Duo</b>, et <b>inviter un ami</b> rapporte 100&nbsp;gems à chacun."
+NEWS = "Nouveau dans la <b>version 3.1</b>&nbsp;: <b>chaque skin a sa propre animation dessinée</b> quand on touche un cubequand on touche un cube, plus de 150&nbsp;animations au total.nbsp;: 192&nbsp;animations au total. Les effets de tap quittent la boutique STYLE et ceux qui en avaient acheté sont remboursés automatiquement. Depuis la 3.0.5, le Pass de saison change de décor chaque mois et la progression se synchronise entre iPhone et iPad. Toujours là&nbsp;: le mode <b>Fusion</b> (3.0.2), le jeu sur <b>iPad</b> et <b>iPhone Duo</b>, et <b>inviter un ami</b> rapporte 100&nbsp;gems à chacun."
 CONTACT = "donttapred.contact@gmail.com"
 # « Ils en parlent » : un article par ligne, le plus récent en premier
 COVERAGE = [
@@ -66,21 +69,23 @@ LANGS = {"fr": "en français", "en": "en anglais"}
 MEDIA_LIST = [
     # (fichier, titre, détail)
     ("icone-dont-tap-red.png", "Icône", "1024 × 1024 · PNG"),
-    ("icone-dont-tap-red-halloween.png", "Icône Halloween", "1024 × 1024 · PNG"),
     ("visuel-dont-tap-red-1024x500.png", "Visuel principal", "1024 × 500 · PNG"),
     ("banniere-dont-tap-red-1024x512.png", "Bannière", "1024 × 512 · PNG"),
     ("logo-lndrs-studio.png", "Logo LNDRS Studio", "1036 × 891 · PNG transparent"),
 ]
 SHOTS = [
+    ("capture-10-accueil-noel.png", "Accueil aux couleurs de Noël"),
+    ("capture-11-pass-de-saison.png", "Pass de saison de décembre (Mythologie)"),
+    ("capture-12-skins-premium.png", "Skins premium animés"),
+    ("capture-13-animation-toucher.png", "Animations au toucher (version 3.1)"),
     ("capture-1-accueil.png", "Accueil"),
     ("capture-2-arcade.png", "Mode Arcade"),
     ("capture-3-rain.png", "Mode Rain"),
     ("capture-4-chrono.png", "Mode Chrono"),
-    ("capture-5-cube-noir.png", "Événement Le Cube Noir"),
+    ("capture-5-cube-noir.png", "Boss Le Cube Noir (novembre 2026)"),
     ("capture-6-classement.png", "Classement mondial"),
-    ("capture-7-skins.png", "Skins Halloween"),
     ("capture-8-amis.png", "Jouer avec ses amis"),
-    ("capture-9-fusion.png", "Mode Fusion (nouveau)"),
+    ("capture-9-fusion.png", "Mode Fusion"),
 ]
 VIDEOS = [
     # (fichier, titre, détail) : 1080 × 1920, H.264
