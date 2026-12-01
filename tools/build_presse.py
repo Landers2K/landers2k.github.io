@@ -53,6 +53,7 @@ FEATURES = [
     ("Classements et amis", "Mondial, de la semaine et du mois, avec des récompenses, et entre amis. Inviter un ami rapporte 100&nbsp;gems à chacun."),
     ("192 skins", "Classiques, premium animés, Originals, de saison, de pass et de Prestige&nbsp;: néon, glace, lave, galaxie, diamant… chacun avec sa propre animation dessinée quand on touche un cube."),
     ("Missions et titres", "Missions du jour et de la semaine, plus de 50&nbsp;titres et un cadeau chaque jour."),
+    ("Noël dans le jeu", "Du 20&nbsp;décembre au 2&nbsp;janvier&nbsp;: accueil aux couleurs de Noël, missions de Noël avec des skins gratuits à gagner, 12&nbsp;skins de saison et un pack Originals de Noël en édition limitée."),
     ("Des saisons", "Halloween, Noël, Saint-Valentin, Pâques&nbsp;: skins et missions en édition limitée."),
     ("Parties rapides", "Quelques minutes suffisent&nbsp;: parfait pour une pause."),
 ]
@@ -69,6 +70,9 @@ LANGS = {"fr": "en français", "en": "en anglais"}
 MEDIA_LIST = [
     # (fichier, titre, détail)
     ("icone-dont-tap-red.png", "Icône", "1024 × 1024 · PNG"),
+    ("jaquette-dont-tap-red-1200x1600.png", "Jaquette", "1200 × 1600 · PNG"),
+    ("logo-dont-tap-red.png", "Logo du jeu", "1551 × 592 · PNG transparent"),
+    ("logo-dont-tap-red-blanc.png", "Logo du jeu (blanc)", "1536 × 577 · PNG transparent"),
     ("visuel-dont-tap-red-1024x500.png", "Visuel principal", "1024 × 500 · PNG"),
     ("banniere-dont-tap-red-1024x512.png", "Bannière", "1024 × 512 · PNG"),
     ("logo-lndrs-studio.png", "Logo LNDRS Studio", "1036 × 891 · PNG transparent"),
