@@ -12,7 +12,7 @@
     {
      "name": "La plus bg☀️",
      "score": 17043,
-     "level": 36,
+     "level": 37,
      "prestige": 2
     },
     {
@@ -68,8 +68,14 @@
     {
      "name": "La plus bg☀️",
      "score": 1952,
-     "level": 35,
+     "level": 37,
      "prestige": 2
+    },
+    {
+     "name": "abcdefg",
+     "score": 399,
+     "level": 8,
+     "prestige": 0
     }
    ]
   },
@@ -78,7 +84,7 @@
     {
      "name": "La plus bg☀️",
      "score": 20548,
-     "level": 36,
+     "level": 37,
      "prestige": 2
     },
     {
@@ -108,7 +114,7 @@
     {
      "name": "Yuraka",
      "score": 9784,
-     "level": 19,
+     "level": 20,
      "prestige": 0
     },
     {
@@ -140,7 +146,7 @@
     {
      "name": "La plus bg☀️",
      "score": 13298,
-     "level": 35,
+     "level": 37,
      "prestige": 2
     },
     {
@@ -148,6 +154,12 @@
      "score": 9987,
      "level": 16,
      "prestige": 1
+    },
+    {
+     "name": "abcdefg",
+     "score": 2534,
+     "level": 8,
+     "prestige": 0
     },
     {
      "name": "Manu",
@@ -180,7 +192,7 @@
     {
      "name": "La plus bg☀️",
      "score": 5029,
-     "level": 36,
+     "level": 37,
      "prestige": 2
     },
     {
@@ -228,15 +240,27 @@
    ],
    "week": [
     {
+     "name": "Landers2K",
+     "score": 4556,
+     "level": 20,
+     "prestige": 2
+    },
+    {
      "name": "La plus bg☀️",
      "score": 3907,
-     "level": 35,
+     "level": 37,
      "prestige": 2
     },
     {
      "name": "Manu",
      "score": 2520,
      "level": 29,
+     "prestige": 0
+    },
+    {
+     "name": "abcdefg",
+     "score": 1876,
+     "level": 8,
      "prestige": 0
     }
    ]
@@ -252,7 +276,7 @@
     {
      "name": "La plus bg☀️",
      "score": 5154,
-     "level": 35,
+     "level": 37,
      "prestige": 2
     },
     {
@@ -314,7 +338,7 @@
     {
      "name": "La plus bg☀️",
      "score": 3185,
-     "level": 35,
+     "level": 37,
      "prestige": 2
     },
     {
@@ -328,10 +352,16 @@
      "score": 1070,
      "level": 10,
      "prestige": 0
+    },
+    {
+     "name": "abcdefg",
+     "score": 145,
+     "level": 8,
+     "prestige": 0
     }
    ]
   }
  },
  "boss": null,
- "updated": "2026-11-30T22:56+01:00"
+ "updated": "2026-12-01T12:48+01:00"
 }
