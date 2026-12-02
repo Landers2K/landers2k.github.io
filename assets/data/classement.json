@@ -12,7 +12,7 @@
     {
      "name": "La plus bg☀️",
      "score": 18932,
-     "level": 39,
+     "level": 40,
      "prestige": 2
     },
     {
@@ -68,7 +68,7 @@
     {
      "name": "La plus bg☀️",
      "score": 18932,
-     "level": 39,
+     "level": 40,
      "prestige": 2
     },
     {
@@ -90,7 +90,7 @@
     {
      "name": "La plus bg☀️",
      "score": 20548,
-     "level": 39,
+     "level": 40,
      "prestige": 2
     },
     {
@@ -151,8 +151,8 @@
    "week": [
     {
      "name": "La plus bg☀️",
-     "score": 13416,
-     "level": 39,
+     "score": 16003,
+     "level": 40,
      "prestige": 2
     },
     {
@@ -204,7 +204,7 @@
     {
      "name": "La plus bg☀️",
      "score": 5029,
-     "level": 39,
+     "level": 40,
      "prestige": 2
     },
     {
@@ -260,7 +260,7 @@
     {
      "name": "La plus bg☀️",
      "score": 3907,
-     "level": 39,
+     "level": 40,
      "prestige": 2
     },
     {
@@ -288,7 +288,7 @@
     {
      "name": "La plus bg☀️",
      "score": 5154,
-     "level": 39,
+     "level": 40,
      "prestige": 2
     },
     {
@@ -299,7 +299,7 @@
     },
     {
      "name": "Landers2K",
-     "score": 3272,
+     "score": 3275,
      "level": 40,
      "prestige": 2
     },
@@ -350,7 +350,13 @@
     {
      "name": "La plus bg☀️",
      "score": 3466,
-     "level": 39,
+     "level": 40,
+     "prestige": 2
+    },
+    {
+     "name": "Landers2K",
+     "score": 3275,
+     "level": 40,
      "prestige": 2
     },
     {
@@ -358,12 +364,6 @@
      "score": 2658,
      "level": 16,
      "prestige": 1
-    },
-    {
-     "name": "Landers2K",
-     "score": 2282,
-     "level": 40,
-     "prestige": 2
     },
     {
      "name": "Davut kaan",
@@ -381,5 +381,5 @@
   }
  },
  "boss": null,
- "updated": "2026-12-02T10:17+01:00"
+ "updated": "2026-12-02T17:01+01:00"
 }
