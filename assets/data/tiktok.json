@@ -3,13 +3,13 @@
   "followers": 6202,
   "likes": 78400,
   "recentVideos": 13,
-  "recentViews": 247769,
+  "recentViews": 247770,
   "bestViews": 94600,
   "latest": {
     "id": "7712871819161685281",
     "url": "https://www.tiktok.com/@landers2k/video/7712871819161685281",
     "description": "Ahaha mais ce jeu est incroyable ! Que des Easter Egg 👀 #Landers2K  #GTAVI  #pourtoiii  #fyp  #GTA6",
-    "plays": 557,
+    "plays": 558,
     "published": "2026-11-27",
     "cover": "assets/img/tiktok-latest.jpg"
   },
@@ -64,7 +64,7 @@
     }
   ],
   "views": {
-    "7712871819161685281": 557,
+    "7712871819161685281": 558,
     "7712871231292198183": 428,
     "7712870826290400545": 6753,
     "7710481983146691872": 707,
@@ -79,5 +79,5 @@
     "7583012184209378582": 94600
   },
   "coverId": "7712871819161685281",
-  "updated": "2026-12-02T17:01:58+00:00"
+  "updated": "2026-12-02T19:02:03+00:00"
 }
