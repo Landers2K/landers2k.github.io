@@ -6,13 +6,13 @@
     {
      "name": "Landers2K",
      "score": 22992,
-     "level": 20,
+     "level": 40,
      "prestige": 2
     },
     {
      "name": "La plus bg☀️",
-     "score": 17043,
-     "level": 37,
+     "score": 18932,
+     "level": 39,
      "prestige": 2
     },
     {
@@ -67,8 +67,8 @@
    "week": [
     {
      "name": "La plus bg☀️",
-     "score": 1952,
-     "level": 37,
+     "score": 18932,
+     "level": 39,
      "prestige": 2
     },
     {
@@ -76,6 +76,12 @@
      "score": 399,
      "level": 8,
      "prestige": 0
+    },
+    {
+     "name": "Landers2K",
+     "score": 197,
+     "level": 40,
+     "prestige": 2
     }
    ]
   },
@@ -84,7 +90,7 @@
     {
      "name": "La plus bg☀️",
      "score": 20548,
-     "level": 37,
+     "level": 39,
      "prestige": 2
     },
     {
@@ -102,7 +108,7 @@
     {
      "name": "Landers2K",
      "score": 11083,
-     "level": 20,
+     "level": 40,
      "prestige": 2
     },
     {
@@ -145,8 +151,8 @@
    "week": [
     {
      "name": "La plus bg☀️",
-     "score": 13298,
-     "level": 37,
+     "score": 13416,
+     "level": 39,
      "prestige": 2
     },
     {
@@ -154,6 +160,12 @@
      "score": 9987,
      "level": 16,
      "prestige": 1
+    },
+    {
+     "name": "Landers2K",
+     "score": 5825,
+     "level": 40,
+     "prestige": 2
     },
     {
      "name": "abcdefg",
@@ -164,7 +176,7 @@
     {
      "name": "Manu",
      "score": 1193,
-     "level": 30,
+     "level": 31,
      "prestige": 0
     },
     {
@@ -180,7 +192,7 @@
     {
      "name": "Landers2K",
      "score": 5190,
-     "level": 20,
+     "level": 40,
      "prestige": 2
     },
     {
@@ -192,7 +204,7 @@
     {
      "name": "La plus bg☀️",
      "score": 5029,
-     "level": 37,
+     "level": 39,
      "prestige": 2
     },
     {
@@ -242,19 +254,19 @@
     {
      "name": "Landers2K",
      "score": 4556,
-     "level": 20,
+     "level": 40,
      "prestige": 2
     },
     {
      "name": "La plus bg☀️",
      "score": 3907,
-     "level": 37,
+     "level": 39,
      "prestige": 2
     },
     {
      "name": "Manu",
      "score": 2520,
-     "level": 30,
+     "level": 31,
      "prestige": 0
     },
     {
@@ -270,13 +282,13 @@
     {
      "name": "Manu",
      "score": 5549,
-     "level": 30,
+     "level": 31,
      "prestige": 0
     },
     {
      "name": "La plus bg☀️",
      "score": 5154,
-     "level": 37,
+     "level": 39,
      "prestige": 2
     },
     {
@@ -288,7 +300,7 @@
     {
      "name": "Landers2K",
      "score": 3272,
-     "level": 20,
+     "level": 40,
      "prestige": 2
     },
     {
@@ -332,13 +344,13 @@
     {
      "name": "Manu",
      "score": 5549,
-     "level": 30,
+     "level": 31,
      "prestige": 0
     },
     {
      "name": "La plus bg☀️",
-     "score": 3185,
-     "level": 37,
+     "score": 3466,
+     "level": 39,
      "prestige": 2
     },
     {
@@ -346,6 +358,12 @@
      "score": 2658,
      "level": 16,
      "prestige": 1
+    },
+    {
+     "name": "Landers2K",
+     "score": 2282,
+     "level": 40,
+     "prestige": 2
     },
     {
      "name": "Davut kaan",
@@ -363,5 +381,5 @@
   }
  },
  "boss": null,
- "updated": "2026-12-01T17:13+01:00"
+ "updated": "2026-12-02T10:17+01:00"
 }
