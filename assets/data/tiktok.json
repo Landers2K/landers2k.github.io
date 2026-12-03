@@ -1,15 +1,15 @@
 {
   "account": "landers2k",
-  "followers": 6202,
+  "followers": 6200,
   "likes": 78400,
   "recentVideos": 13,
-  "recentViews": 247770,
+  "recentViews": 247790,
   "bestViews": 94600,
   "latest": {
     "id": "7712871819161685281",
     "url": "https://www.tiktok.com/@landers2k/video/7712871819161685281",
     "description": "Ahaha mais ce jeu est incroyable ! Que des Easter Egg 👀 #Landers2K  #GTAVI  #pourtoiii  #fyp  #GTA6",
-    "plays": 558,
+    "plays": 562,
     "published": "2026-11-27",
     "cover": "assets/img/tiktok-latest.jpg"
   },
@@ -18,7 +18,7 @@
       "id": "7712871231292198183",
       "url": "https://www.tiktok.com/@landers2k/video/7712871231292198183",
       "description": "J’étais dans un putain de vaisseau spatial 🛸  #Landers2K  #GTAVI  #pourtoiii  #fyp  #GTA6",
-      "plays": 428,
+      "plays": 435,
       "published": "2026-11-27",
       "cover": "assets/img/tiktok/7712871231292198183.webp"
     },
@@ -34,7 +34,7 @@
       "id": "7710481983146691872",
       "url": "https://www.tiktok.com/@landers2k/video/7710481983146691872",
       "description": "Jason serait Clark Kent ??  #Landers2K  #GTAVI  #pourtoiii  #fyp  #GTA6",
-      "plays": 707,
+      "plays": 709,
       "published": "2026-11-21",
       "cover": "assets/img/tiktok/7710481983146691872.webp"
     },
@@ -42,7 +42,7 @@
       "id": "7710481652413238561",
       "url": "https://www.tiktok.com/@landers2k/video/7710481652413238561",
       "description": "Uber dans GTA VI ? 👀 #Landers2K  #GTAVI  #pourtoiii  #fyp  #GTA6",
-      "plays": 727,
+      "plays": 728,
       "published": "2026-11-21",
       "cover": "assets/img/tiktok/7710481652413238561.webp"
     },
@@ -50,7 +50,7 @@
       "id": "7710481333428030752",
       "url": "https://www.tiktok.com/@landers2k/video/7710481333428030752",
       "description": "Ils ne se relèveront pas 😌 #Landers2K  #GTAVI  #pourtoiii  #fyp  #GTA6",
-      "plays": 702,
+      "plays": 703,
       "published": "2026-11-21",
       "cover": "assets/img/tiktok/7710481333428030752.webp"
     },
@@ -58,26 +58,26 @@
       "id": "7710480962135575840",
       "url": "https://www.tiktok.com/@landers2k/video/7710480962135575840",
       "description": "Cette mission en folie, n’ouvrez pas toutes les portes hein 👀🔞 #Landers2K  #GTAVI  #pourtoiii  #fyp  #GTA6",
-      "plays": 752,
+      "plays": 753,
       "published": "2026-11-21",
       "cover": "assets/img/tiktok/7710480962135575840.webp"
     }
   ],
   "views": {
-    "7712871819161685281": 558,
-    "7712871231292198183": 428,
+    "7712871819161685281": 562,
+    "7712871231292198183": 435,
     "7712870826290400545": 6753,
-    "7710481983146691872": 707,
-    "7710481652413238561": 727,
-    "7710481333428030752": 702,
-    "7710480962135575840": 752,
-    "7710480634333957408": 648,
-    "7710480268427021601": 780,
-    "7709740958270639393": 15,
+    "7710481983146691872": 709,
+    "7710481652413238561": 728,
+    "7710481333428030752": 703,
+    "7710480962135575840": 753,
+    "7710480634333957408": 650,
+    "7710480268427021601": 781,
+    "7709740958270639393": 16,
     "7620939508799802647": 67800,
     "7619774411234692374": 73300,
     "7583012184209378582": 94600
   },
   "coverId": "7712871819161685281",
-  "updated": "2026-12-02T19:02:03+00:00"
+  "updated": "2026-12-03T13:22:55+00:00"
 }
