@@ -3,13 +3,13 @@
   "followers": 6197,
   "likes": 78400,
   "recentVideos": 13,
-  "recentViews": 248010,
+  "recentViews": 248013,
   "bestViews": 94800,
   "latest": {
     "id": "7712871819161685281",
     "url": "https://www.tiktok.com/@landers2k/video/7712871819161685281",
     "description": "Ahaha mais ce jeu est incroyable ! Que des Easter Egg 👀 #Landers2K  #GTAVI  #pourtoiii  #fyp  #GTA6",
-    "plays": 567,
+    "plays": 569,
     "published": "2026-11-27",
     "cover": "assets/img/tiktok-latest.jpg"
   },
@@ -34,7 +34,7 @@
       "id": "7710481983146691872",
       "url": "https://www.tiktok.com/@landers2k/video/7710481983146691872",
       "description": "Jason serait Clark Kent ??  #Landers2K  #GTAVI  #pourtoiii  #fyp  #GTA6",
-      "plays": 710,
+      "plays": 711,
       "published": "2026-11-21",
       "cover": "assets/img/tiktok/7710481983146691872.webp"
     },
@@ -64,10 +64,10 @@
     }
   ],
   "views": {
-    "7712871819161685281": 567,
+    "7712871819161685281": 569,
     "7712871231292198183": 443,
     "7712870826290400545": 6754,
-    "7710481983146691872": 710,
+    "7710481983146691872": 711,
     "7710481652413238561": 729,
     "7710481333428030752": 703,
     "7710480962135575840": 754,
@@ -79,5 +79,5 @@
     "7583012184209378582": 94800
   },
   "coverId": "7712871819161685281",
-  "updated": "2026-12-05T09:01:54+00:00"
+  "updated": "2026-12-05T17:58:23+00:00"
 }

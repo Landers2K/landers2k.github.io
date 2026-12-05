@@ -72,6 +72,12 @@
      "prestige": 2
     },
     {
+     "name": "JKR",
+     "score": 1088,
+     "level": 5,
+     "prestige": 0
+    },
+    {
      "name": "abcdefg",
      "score": 399,
      "level": 8,
@@ -174,6 +180,12 @@
      "prestige": 0
     },
     {
+     "name": "JKR",
+     "score": 1820,
+     "level": 3,
+     "prestige": 0
+    },
+    {
      "name": "Manu",
      "score": 1193,
      "level": 32,
@@ -262,6 +274,12 @@
      "score": 4556,
      "level": 42,
      "prestige": 2
+    },
+    {
+     "name": "JKR",
+     "score": 3204,
+     "level": 3,
+     "prestige": 0
     },
     {
      "name": "Manu",
@@ -372,6 +390,12 @@
      "prestige": 0
     },
     {
+     "name": "JKR",
+     "score": 490,
+     "level": 3,
+     "prestige": 0
+    },
+    {
      "name": "abcdefg",
      "score": 145,
      "level": 8,
@@ -381,5 +405,5 @@
   }
  },
  "boss": null,
- "updated": "2026-12-05T01:56+01:00"
+ "updated": "2026-12-05T18:58+01:00"
 }
