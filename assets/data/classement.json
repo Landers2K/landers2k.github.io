@@ -292,6 +292,12 @@
      "score": 1876,
      "level": 8,
      "prestige": 0
+    },
+    {
+     "name": "N",
+     "score": 818,
+     "level": 2,
+     "prestige": 0
     }
    ]
   },
@@ -405,5 +411,5 @@
   }
  },
  "boss": null,
- "updated": "2026-12-06T01:01+01:00"
+ "updated": "2026-12-06T08:29+01:00"
 }
