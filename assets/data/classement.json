@@ -10,10 +10,10 @@
      "prestige": 2
     },
     {
-     "name": "La plus bg☀️",
+     "name": "Ophé la bg",
      "score": 18932,
-     "level": 48,
-     "prestige": 2
+     "level": 1,
+     "prestige": 3
     },
     {
      "name": "Taii",
@@ -66,10 +66,10 @@
    ],
    "week": [
     {
-     "name": "La plus bg☀️",
+     "name": "Ophé la bg",
      "score": 18932,
-     "level": 48,
-     "prestige": 2
+     "level": 1,
+     "prestige": 3
     },
     {
      "name": "JKR",
@@ -94,10 +94,10 @@
   "rain": {
    "all": [
     {
-     "name": "La plus bg☀️",
+     "name": "Ophé la bg",
      "score": 20548,
-     "level": 48,
-     "prestige": 2
+     "level": 1,
+     "prestige": 3
     },
     {
      "name": "Bhoulia",
@@ -156,10 +156,16 @@
    ],
    "week": [
     {
-     "name": "La plus bg☀️",
+     "name": "Ophé la bg",
      "score": 16003,
-     "level": 48,
-     "prestige": 2
+     "level": 1,
+     "prestige": 3
+    },
+    {
+     "name": "MLDS",
+     "score": 10507,
+     "level": 21,
+     "prestige": 5
     },
     {
      "name": "Bhoulia",
@@ -214,10 +220,10 @@
      "prestige": 5
     },
     {
-     "name": "La plus bg☀️",
+     "name": "Ophé la bg",
      "score": 5029,
-     "level": 48,
-     "prestige": 2
+     "level": 1,
+     "prestige": 3
     },
     {
      "name": "bosnawi18",
@@ -264,10 +270,10 @@
    ],
    "week": [
     {
-     "name": "La plus bg☀️",
+     "name": "Ophé la bg",
      "score": 4655,
-     "level": 48,
-     "prestige": 2
+     "level": 1,
+     "prestige": 3
     },
     {
      "name": "Landers2K",
@@ -279,6 +285,12 @@
      "name": "JKR",
      "score": 3204,
      "level": 3,
+     "prestige": 0
+    },
+    {
+     "name": "Aaaaa",
+     "score": 2742,
+     "level": 2,
      "prestige": 0
     },
     {
@@ -310,10 +322,10 @@
      "prestige": 0
     },
     {
-     "name": "La plus bg☀️",
+     "name": "Ophé la bg",
      "score": 5154,
-     "level": 48,
-     "prestige": 2
+     "level": 1,
+     "prestige": 3
     },
     {
      "name": "Tony",
@@ -372,10 +384,10 @@
      "prestige": 0
     },
     {
-     "name": "La plus bg☀️",
+     "name": "Ophé la bg",
      "score": 4687,
-     "level": 48,
-     "prestige": 2
+     "level": 1,
+     "prestige": 3
     },
     {
      "name": "Landers2K",
@@ -411,5 +423,5 @@
   }
  },
  "boss": null,
- "updated": "2026-12-06T08:29+01:00"
+ "updated": "2026-12-06T18:07+01:00"
 }
