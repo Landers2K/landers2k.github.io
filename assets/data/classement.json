@@ -5,14 +5,14 @@
    "all": [
     {
      "name": "Landers2K",
-     "score": 22992,
-     "level": 42,
-     "prestige": 2
+     "score": 23701,
+     "level": 11,
+     "prestige": 3
     },
     {
      "name": "Ophé la bg",
      "score": 18932,
-     "level": 1,
+     "level": 7,
      "prestige": 3
     },
     {
@@ -64,14 +64,33 @@
      "prestige": 1
     }
    ],
-   "week": []
+   "week": [
+    {
+     "name": "Landers2K",
+     "score": 23701,
+     "level": 11,
+     "prestige": 3
+    },
+    {
+     "name": "Trowa",
+     "score": 324,
+     "level": 3,
+     "prestige": 0
+    },
+    {
+     "name": "Werfty069",
+     "score": 225,
+     "level": 18,
+     "prestige": 0
+    }
+   ]
   },
   "rain": {
    "all": [
     {
      "name": "Ophé la bg",
      "score": 20548,
-     "level": 1,
+     "level": 7,
      "prestige": 3
     },
     {
@@ -89,8 +108,8 @@
     {
      "name": "Landers2K",
      "score": 11083,
-     "level": 42,
-     "prestige": 2
+     "level": 11,
+     "prestige": 3
     },
     {
      "name": "clem clem",
@@ -131,8 +150,38 @@
    ],
    "week": [
     {
+     "name": "Ophé la bg",
+     "score": 15919,
+     "level": 7,
+     "prestige": 3
+    },
+    {
+     "name": "Landers2K",
+     "score": 10903,
+     "level": 11,
+     "prestige": 3
+    },
+    {
      "name": "Aaaaa",
      "score": 1448,
+     "level": 3,
+     "prestige": 0
+    },
+    {
+     "name": "Werfty069",
+     "score": 1372,
+     "level": 18,
+     "prestige": 0
+    },
+    {
+     "name": "Trowa",
+     "score": 1297,
+     "level": 3,
+     "prestige": 0
+    },
+    {
+     "name": "Tutkun  uras",
+     "score": 1077,
      "level": 3,
      "prestige": 0
     }
@@ -143,8 +192,8 @@
     {
      "name": "Landers2K",
      "score": 5190,
-     "level": 42,
-     "prestige": 2
+     "level": 11,
+     "prestige": 3
     },
     {
      "name": "MLDS",
@@ -155,7 +204,7 @@
     {
      "name": "Ophé la bg",
      "score": 5029,
-     "level": 1,
+     "level": 7,
      "prestige": 3
     },
     {
@@ -201,7 +250,32 @@
      "prestige": 0
     }
    ],
-   "week": []
+   "week": [
+    {
+     "name": "Ophé la bg",
+     "score": 4272,
+     "level": 7,
+     "prestige": 3
+    },
+    {
+     "name": "Landers2K",
+     "score": 4056,
+     "level": 11,
+     "prestige": 3
+    },
+    {
+     "name": "Trowa",
+     "score": 2937,
+     "level": 3,
+     "prestige": 0
+    },
+    {
+     "name": "JOUEUR1141",
+     "score": 540,
+     "level": 1,
+     "prestige": 0
+    }
+   ]
   },
   "fusion": {
    "all": [
@@ -214,7 +288,7 @@
     {
      "name": "Ophé la bg",
      "score": 5154,
-     "level": 1,
+     "level": 7,
      "prestige": 3
     },
     {
@@ -226,8 +300,8 @@
     {
      "name": "Landers2K",
      "score": 3275,
-     "level": 42,
-     "prestige": 2
+     "level": 11,
+     "prestige": 3
     },
     {
      "name": "Bhoulia",
@@ -266,9 +340,28 @@
      "prestige": 0
     }
    ],
-   "week": []
+   "week": [
+    {
+     "name": "Landers2K",
+     "score": 3098,
+     "level": 11,
+     "prestige": 3
+    },
+    {
+     "name": "Manu",
+     "score": 2003,
+     "level": 32,
+     "prestige": 0
+    },
+    {
+     "name": "Ophé la bg",
+     "score": 2002,
+     "level": 7,
+     "prestige": 3
+    }
+   ]
   }
  },
  "boss": null,
- "updated": "2026-12-07T09:06+01:00"
+ "updated": "2026-12-07T22:52+01:00"
 }
