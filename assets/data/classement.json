@@ -12,7 +12,7 @@
     {
      "name": "Ophé la bg",
      "score": 18932,
-     "level": 7,
+     "level": 15,
      "prestige": 3
     },
     {
@@ -72,6 +72,12 @@
      "prestige": 3
     },
     {
+     "name": "Ophé la bg",
+     "score": 623,
+     "level": 15,
+     "prestige": 3
+    },
+    {
      "name": "Trowa",
      "score": 324,
      "level": 3,
@@ -90,7 +96,7 @@
     {
      "name": "Ophé la bg",
      "score": 20548,
-     "level": 7,
+     "level": 15,
      "prestige": 3
     },
     {
@@ -152,7 +158,7 @@
     {
      "name": "Ophé la bg",
      "score": 15919,
-     "level": 7,
+     "level": 15,
      "prestige": 3
     },
     {
@@ -204,7 +210,7 @@
     {
      "name": "Ophé la bg",
      "score": 5029,
-     "level": 7,
+     "level": 15,
      "prestige": 3
     },
     {
@@ -254,7 +260,7 @@
     {
      "name": "Ophé la bg",
      "score": 4272,
-     "level": 7,
+     "level": 15,
      "prestige": 3
     },
     {
@@ -288,7 +294,7 @@
     {
      "name": "Ophé la bg",
      "score": 5154,
-     "level": 7,
+     "level": 15,
      "prestige": 3
     },
     {
@@ -356,12 +362,12 @@
     {
      "name": "Ophé la bg",
      "score": 2002,
-     "level": 7,
+     "level": 15,
      "prestige": 3
     }
    ]
   }
  },
  "boss": null,
- "updated": "2026-12-07T22:52+01:00"
+ "updated": "2026-12-08T08:41+01:00"
 }
