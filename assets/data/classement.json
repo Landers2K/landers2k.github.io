@@ -176,7 +176,7 @@
     {
      "name": "Aaaaa",
      "score": 1448,
-     "level": 3,
+     "level": 4,
      "prestige": 0
     },
     {
@@ -370,10 +370,16 @@
      "score": 2922,
      "level": 32,
      "prestige": 0
+    },
+    {
+     "name": "Aaaaa",
+     "score": 637,
+     "level": 4,
+     "prestige": 0
     }
    ]
   }
  },
  "boss": null,
- "updated": "2026-12-08T21:24+01:00"
+ "updated": "2026-12-09T14:09+01:00"
 }
