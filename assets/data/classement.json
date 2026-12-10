@@ -6,13 +6,13 @@
     {
      "name": "Landers2K",
      "score": 23701,
-     "level": 14,
+     "level": 15,
      "prestige": 3
     },
     {
      "name": "Ophé la bg",
      "score": 18932,
-     "level": 21,
+     "level": 25,
      "prestige": 3
     },
     {
@@ -24,7 +24,7 @@
     {
      "name": "MLDS",
      "score": 15611,
-     "level": 21,
+     "level": 29,
      "prestige": 5
     },
     {
@@ -68,13 +68,13 @@
     {
      "name": "Landers2K",
      "score": 23701,
-     "level": 14,
+     "level": 15,
      "prestige": 3
     },
     {
      "name": "Ophé la bg",
      "score": 3415,
-     "level": 21,
+     "level": 25,
      "prestige": 3
     },
     {
@@ -102,7 +102,7 @@
     {
      "name": "Ophé la bg",
      "score": 20548,
-     "level": 21,
+     "level": 25,
      "prestige": 3
     },
     {
@@ -114,13 +114,13 @@
     {
      "name": "MLDS",
      "score": 17266,
-     "level": 21,
+     "level": 29,
      "prestige": 5
     },
     {
      "name": "Landers2K",
      "score": 11083,
-     "level": 14,
+     "level": 15,
      "prestige": 3
     },
     {
@@ -164,13 +164,13 @@
     {
      "name": "Ophé la bg",
      "score": 15919,
-     "level": 21,
+     "level": 25,
      "prestige": 3
     },
     {
      "name": "Landers2K",
      "score": 10903,
-     "level": 14,
+     "level": 15,
      "prestige": 3
     },
     {
@@ -204,19 +204,19 @@
     {
      "name": "Landers2K",
      "score": 5190,
-     "level": 14,
+     "level": 15,
      "prestige": 3
     },
     {
      "name": "MLDS",
      "score": 5184,
-     "level": 21,
+     "level": 29,
      "prestige": 5
     },
     {
      "name": "Ophé la bg",
      "score": 5029,
-     "level": 21,
+     "level": 25,
      "prestige": 3
     },
     {
@@ -264,15 +264,21 @@
    ],
    "week": [
     {
+     "name": "MLDS",
+     "score": 4586,
+     "level": 29,
+     "prestige": 5
+    },
+    {
      "name": "Ophé la bg",
      "score": 4272,
-     "level": 21,
+     "level": 25,
      "prestige": 3
     },
     {
      "name": "Landers2K",
      "score": 4056,
-     "level": 14,
+     "level": 15,
      "prestige": 3
     },
     {
@@ -292,16 +298,16 @@
   "fusion": {
    "all": [
     {
-     "name": "Manu",
-     "score": 5549,
-     "level": 32,
-     "prestige": 0
+     "name": "Ophé la bg",
+     "score": 11354,
+     "level": 25,
+     "prestige": 3
     },
     {
-     "name": "Ophé la bg",
-     "score": 5154,
-     "level": 21,
-     "prestige": 3
+     "name": "Manu",
+     "score": 5549,
+     "level": 33,
+     "prestige": 0
     },
     {
      "name": "Tony",
@@ -312,7 +318,7 @@
     {
      "name": "Landers2K",
      "score": 3336,
-     "level": 14,
+     "level": 15,
      "prestige": 3
     },
     {
@@ -324,7 +330,7 @@
     {
      "name": "MLDS",
      "score": 2966,
-     "level": 21,
+     "level": 29,
      "prestige": 5
     },
     {
@@ -355,20 +361,20 @@
    "week": [
     {
      "name": "Ophé la bg",
-     "score": 4369,
-     "level": 21,
+     "score": 11354,
+     "level": 25,
      "prestige": 3
     },
     {
      "name": "Landers2K",
      "score": 3336,
-     "level": 14,
+     "level": 15,
      "prestige": 3
     },
     {
      "name": "Manu",
      "score": 2922,
-     "level": 32,
+     "level": 33,
      "prestige": 0
     },
     {
@@ -381,5 +387,5 @@
   }
  },
  "boss": null,
- "updated": "2026-12-10T10:34+01:00"
+ "updated": "2026-12-11T00:11+01:00"
 }
