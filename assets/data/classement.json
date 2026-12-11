@@ -366,16 +366,16 @@
      "prestige": 3
     },
     {
+     "name": "Manu",
+     "score": 3442,
+     "level": 33,
+     "prestige": 0
+    },
+    {
      "name": "Landers2K",
      "score": 3336,
      "level": 15,
      "prestige": 3
-    },
-    {
-     "name": "Manu",
-     "score": 2922,
-     "level": 33,
-     "prestige": 0
     },
     {
      "name": "Aaaaa",
@@ -387,5 +387,5 @@
   }
  },
  "boss": null,
- "updated": "2026-12-11T00:11+01:00"
+ "updated": "2026-12-11T20:49+01:00"
 }
