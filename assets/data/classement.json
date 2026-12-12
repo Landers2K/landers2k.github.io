@@ -6,7 +6,7 @@
     {
      "name": "Landers2K",
      "score": 23701,
-     "level": 15,
+     "level": 33,
      "prestige": 3
     },
     {
@@ -68,7 +68,7 @@
     {
      "name": "Landers2K",
      "score": 23701,
-     "level": 15,
+     "level": 33,
      "prestige": 3
     },
     {
@@ -120,7 +120,7 @@
     {
      "name": "Landers2K",
      "score": 11083,
-     "level": 15,
+     "level": 33,
      "prestige": 3
     },
     {
@@ -170,7 +170,7 @@
     {
      "name": "Landers2K",
      "score": 10903,
-     "level": 15,
+     "level": 33,
      "prestige": 3
     },
     {
@@ -204,7 +204,7 @@
     {
      "name": "Landers2K",
      "score": 5190,
-     "level": 15,
+     "level": 33,
      "prestige": 3
     },
     {
@@ -278,7 +278,7 @@
     {
      "name": "Landers2K",
      "score": 4056,
-     "level": 15,
+     "level": 33,
      "prestige": 3
     },
     {
@@ -306,7 +306,7 @@
     {
      "name": "Manu",
      "score": 5549,
-     "level": 33,
+     "level": 34,
      "prestige": 0
     },
     {
@@ -318,7 +318,7 @@
     {
      "name": "Landers2K",
      "score": 3336,
-     "level": 15,
+     "level": 33,
      "prestige": 3
     },
     {
@@ -368,13 +368,13 @@
     {
      "name": "Manu",
      "score": 3442,
-     "level": 33,
+     "level": 34,
      "prestige": 0
     },
     {
      "name": "Landers2K",
      "score": 3336,
-     "level": 15,
+     "level": 33,
      "prestige": 3
     },
     {
@@ -387,5 +387,5 @@
   }
  },
  "boss": null,
- "updated": "2026-12-11T20:49+01:00"
+ "updated": "2026-12-12T12:04+01:00"
 }
