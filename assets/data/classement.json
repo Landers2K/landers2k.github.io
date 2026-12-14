@@ -1,5 +1,5 @@
 {
- "week": "w2971",
+ "week": "w2972",
  "modes": {
   "arcade": {
    "all": [
@@ -64,38 +64,7 @@
      "prestige": 1
     }
    ],
-   "week": [
-    {
-     "name": "Landers2K",
-     "score": 23701,
-     "level": 33,
-     "prestige": 3
-    },
-    {
-     "name": "Ophé la bg",
-     "score": 3415,
-     "level": 29,
-     "prestige": 3
-    },
-    {
-     "name": "Trowa",
-     "score": 324,
-     "level": 3,
-     "prestige": 0
-    },
-    {
-     "name": "Werfty069",
-     "score": 225,
-     "level": 20,
-     "prestige": 0
-    },
-    {
-     "name": "JOUEUR2987",
-     "score": 97,
-     "level": 1,
-     "prestige": 0
-    }
-   ]
+   "week": []
   },
   "rain": {
    "all": [
@@ -160,44 +129,7 @@
      "prestige": 0
     }
    ],
-   "week": [
-    {
-     "name": "Ophé la bg",
-     "score": 15919,
-     "level": 29,
-     "prestige": 3
-    },
-    {
-     "name": "Landers2K",
-     "score": 10903,
-     "level": 33,
-     "prestige": 3
-    },
-    {
-     "name": "Aaaaa",
-     "score": 1448,
-     "level": 4,
-     "prestige": 0
-    },
-    {
-     "name": "Werfty069",
-     "score": 1372,
-     "level": 20,
-     "prestige": 0
-    },
-    {
-     "name": "Trowa",
-     "score": 1297,
-     "level": 3,
-     "prestige": 0
-    },
-    {
-     "name": "Tutkun  uras",
-     "score": 1077,
-     "level": 3,
-     "prestige": 0
-    }
-   ]
+   "week": []
   },
   "chrono": {
    "all": [
@@ -262,38 +194,7 @@
      "prestige": 0
     }
    ],
-   "week": [
-    {
-     "name": "MLDS",
-     "score": 4586,
-     "level": 29,
-     "prestige": 5
-    },
-    {
-     "name": "Ophé la bg",
-     "score": 4272,
-     "level": 29,
-     "prestige": 3
-    },
-    {
-     "name": "Landers2K",
-     "score": 4056,
-     "level": 33,
-     "prestige": 3
-    },
-    {
-     "name": "Trowa",
-     "score": 2937,
-     "level": 3,
-     "prestige": 0
-    },
-    {
-     "name": "JOUEUR1141",
-     "score": 540,
-     "level": 1,
-     "prestige": 0
-    }
-   ]
+   "week": []
   },
   "fusion": {
    "all": [
@@ -358,34 +259,9 @@
      "prestige": 0
     }
    ],
-   "week": [
-    {
-     "name": "Ophé la bg",
-     "score": 11354,
-     "level": 29,
-     "prestige": 3
-    },
-    {
-     "name": "Manu",
-     "score": 3442,
-     "level": 34,
-     "prestige": 0
-    },
-    {
-     "name": "Landers2K",
-     "score": 3336,
-     "level": 33,
-     "prestige": 3
-    },
-    {
-     "name": "Aaaaa",
-     "score": 637,
-     "level": 4,
-     "prestige": 0
-    }
-   ]
+   "week": []
   }
  },
  "boss": null,
- "updated": "2026-12-13T18:38+01:00"
+ "updated": "2026-12-14T08:51+01:00"
 }
