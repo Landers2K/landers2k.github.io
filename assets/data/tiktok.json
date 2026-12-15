@@ -1,10 +1,10 @@
 {
   "account": "landers2k",
-  "followers": 6189,
+  "followers": 6186,
   "likes": 78400,
   "recentVideos": 13,
-  "recentViews": 248638,
-  "bestViews": 95300,
+  "recentViews": 248742,
+  "bestViews": 95400,
   "latest": {
     "id": "7712871819161685281",
     "url": "https://www.tiktok.com/@landers2k/video/7712871819161685281",
@@ -18,7 +18,7 @@
       "id": "7712871231292198183",
       "url": "https://www.tiktok.com/@landers2k/video/7712871231292198183",
       "description": "J’étais dans un putain de vaisseau spatial 🛸  #Landers2K  #GTAVI  #pourtoiii  #fyp  #GTA6",
-      "plays": 470,
+      "plays": 473,
       "published": "2026-11-27",
       "cover": "assets/img/tiktok/7712871231292198183.webp"
     },
@@ -50,7 +50,7 @@
       "id": "7710481333428030752",
       "url": "https://www.tiktok.com/@landers2k/video/7710481333428030752",
       "description": "Ils ne se relèveront pas 😌 #Landers2K  #GTAVI  #pourtoiii  #fyp  #GTA6",
-      "plays": 714,
+      "plays": 715,
       "published": "2026-11-21",
       "cover": "assets/img/tiktok/7710481333428030752.webp"
     },
@@ -65,19 +65,19 @@
   ],
   "views": {
     "7712871819161685281": 600,
-    "7712871231292198183": 470,
+    "7712871231292198183": 473,
     "7712870826290400545": 6761,
     "7710481983146691872": 721,
     "7710481652413238561": 735,
-    "7710481333428030752": 714,
+    "7710481333428030752": 715,
     "7710480962135575840": 759,
     "7710480634333957408": 658,
     "7710480268427021601": 795,
     "7709740958270639393": 25,
     "7620939508799802647": 67800,
     "7619774411234692374": 73300,
-    "7583012184209378582": 95300
+    "7583012184209378582": 95400
   },
   "coverId": "7712871819161685281",
-  "updated": "2026-12-14T07:51:48+00:00"
+  "updated": "2026-12-15T05:04:43+00:00"
 }

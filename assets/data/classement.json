@@ -6,7 +6,7 @@
     {
      "name": "Landers2K",
      "score": 23701,
-     "level": 33,
+     "level": 35,
      "prestige": 3
     },
     {
@@ -64,7 +64,14 @@
      "prestige": 1
     }
    ],
-   "week": []
+   "week": [
+    {
+     "name": "Jujukitkat",
+     "score": 156,
+     "level": 5,
+     "prestige": 0
+    }
+   ]
   },
   "rain": {
    "all": [
@@ -89,7 +96,7 @@
     {
      "name": "Landers2K",
      "score": 11083,
-     "level": 33,
+     "level": 35,
      "prestige": 3
     },
     {
@@ -129,14 +136,21 @@
      "prestige": 0
     }
    ],
-   "week": []
+   "week": [
+    {
+     "name": "Jujukitkat",
+     "score": 1743,
+     "level": 5,
+     "prestige": 0
+    }
+   ]
   },
   "chrono": {
    "all": [
     {
      "name": "Landers2K",
      "score": 5190,
-     "level": 33,
+     "level": 35,
      "prestige": 3
     },
     {
@@ -206,8 +220,8 @@
     },
     {
      "name": "Manu",
-     "score": 5549,
-     "level": 34,
+     "score": 7904,
+     "level": 35,
      "prestige": 0
     },
     {
@@ -219,7 +233,7 @@
     {
      "name": "Landers2K",
      "score": 3336,
-     "level": 33,
+     "level": 35,
      "prestige": 3
     },
     {
@@ -259,9 +273,22 @@
      "prestige": 0
     }
    ],
-   "week": []
+   "week": [
+    {
+     "name": "Manu",
+     "score": 7904,
+     "level": 35,
+     "prestige": 0
+    },
+    {
+     "name": "Jujukitkat",
+     "score": 1463,
+     "level": 5,
+     "prestige": 0
+    }
+   ]
   }
  },
  "boss": null,
- "updated": "2026-12-14T08:51+01:00"
+ "updated": "2026-12-15T06:04+01:00"
 }
