@@ -3,7 +3,7 @@
   "followers": 6178,
   "likes": 78400,
   "recentVideos": 13,
-  "recentViews": 248873,
+  "recentViews": 248879,
   "bestViews": 95500,
   "latest": {
     "id": "7712871819161685281",
@@ -18,7 +18,7 @@
       "id": "7712871231292198183",
       "url": "https://www.tiktok.com/@landers2k/video/7712871231292198183",
       "description": "J’étais dans un putain de vaisseau spatial 🛸  #Landers2K  #GTAVI  #pourtoiii  #fyp  #GTA6",
-      "plays": 478,
+      "plays": 479,
       "published": "2026-11-27",
       "cover": "assets/img/tiktok/7712871231292198183.webp"
     },
@@ -26,7 +26,7 @@
       "id": "7712870826290400545",
       "url": "https://www.tiktok.com/@landers2k/video/7712870826290400545",
       "description": "Trop de wesh dans la vidéo mais vas-y, des putains d’Aliens dans le jeu aussi 🛸 #Landers2K  #GTAVI  #pourtoiii  #fyp  #GTA6",
-      "plays": 6763,
+      "plays": 6765,
       "published": "2026-11-27",
       "cover": "assets/img/tiktok/7712870826290400545.webp"
     },
@@ -34,7 +34,7 @@
       "id": "7710481983146691872",
       "url": "https://www.tiktok.com/@landers2k/video/7710481983146691872",
       "description": "Jason serait Clark Kent ??  #Landers2K  #GTAVI  #pourtoiii  #fyp  #GTA6",
-      "plays": 727,
+      "plays": 729,
       "published": "2026-11-21",
       "cover": "assets/img/tiktok/7710481983146691872.webp"
     },
@@ -58,19 +58,19 @@
       "id": "7710480962135575840",
       "url": "https://www.tiktok.com/@landers2k/video/7710480962135575840",
       "description": "Cette mission en folie, n’ouvrez pas toutes les portes hein 👀🔞 #Landers2K  #GTAVI  #pourtoiii  #fyp  #GTA6",
-      "plays": 760,
+      "plays": 761,
       "published": "2026-11-21",
       "cover": "assets/img/tiktok/7710480962135575840.webp"
     }
   ],
   "views": {
     "7712871819161685281": 604,
-    "7712871231292198183": 478,
-    "7712870826290400545": 6763,
-    "7710481983146691872": 727,
+    "7712871231292198183": 479,
+    "7712870826290400545": 6765,
+    "7710481983146691872": 729,
     "7710481652413238561": 741,
     "7710481333428030752": 716,
-    "7710480962135575840": 760,
+    "7710480962135575840": 761,
     "7710480634333957408": 662,
     "7710480268427021601": 796,
     "7709740958270639393": 26,
@@ -79,5 +79,5 @@
     "7583012184209378582": 95500
   },
   "coverId": "7712871819161685281",
-  "updated": "2026-12-17T16:33:04+00:00"
+  "updated": "2026-12-17T21:12:25+00:00"
 }

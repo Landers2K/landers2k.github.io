@@ -6,7 +6,7 @@
     {
      "name": "Landers2K",
      "score": 23701,
-     "level": 35,
+     "level": 36,
      "prestige": 3
     },
     {
@@ -102,7 +102,7 @@
     {
      "name": "Landers2K",
      "score": 11083,
-     "level": 35,
+     "level": 36,
      "prestige": 3
     },
     {
@@ -152,7 +152,7 @@
     {
      "name": "Landers2K",
      "score": 7543,
-     "level": 35,
+     "level": 36,
      "prestige": 3
     },
     {
@@ -192,7 +192,7 @@
     {
      "name": "Landers2K",
      "score": 5190,
-     "level": 35,
+     "level": 36,
      "prestige": 3
     },
     {
@@ -258,6 +258,12 @@
      "prestige": 0
     },
     {
+     "name": "Landers2K",
+     "score": 3852,
+     "level": 36,
+     "prestige": 3
+    },
+    {
      "name": "Jujukitkat",
      "score": 3687,
      "level": 6,
@@ -288,7 +294,7 @@
     {
      "name": "Landers2K",
      "score": 3336,
-     "level": 35,
+     "level": 36,
      "prestige": 3
     },
     {
@@ -363,5 +369,5 @@
   }
  },
  "boss": null,
- "updated": "2026-12-17T17:33+01:00"
+ "updated": "2026-12-17T22:12+01:00"
 }
