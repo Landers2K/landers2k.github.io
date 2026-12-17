@@ -24,7 +24,7 @@
     {
      "name": "MLDS",
      "score": 15611,
-     "level": 29,
+     "level": 31,
      "prestige": 5
     },
     {
@@ -90,7 +90,7 @@
     {
      "name": "MLDS",
      "score": 17266,
-     "level": 29,
+     "level": 31,
      "prestige": 5
     },
     {
@@ -174,7 +174,7 @@
     {
      "name": "MLDS",
      "score": 5184,
-     "level": 29,
+     "level": 31,
      "prestige": 5
     },
     {
@@ -263,7 +263,7 @@
     {
      "name": "MLDS",
      "score": 2966,
-     "level": 29,
+     "level": 31,
      "prestige": 5
     },
     {
@@ -320,5 +320,5 @@
   }
  },
  "boss": null,
- "updated": "2026-12-16T22:43+01:00"
+ "updated": "2026-12-17T03:23+01:00"
 }
