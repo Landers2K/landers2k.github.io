@@ -68,7 +68,13 @@
     {
      "name": "Jujukitkat",
      "score": 156,
-     "level": 5,
+     "level": 6,
+     "prestige": 0
+    },
+    {
+     "name": "iop",
+     "score": 85,
+     "level": 4,
      "prestige": 0
     }
    ]
@@ -138,6 +144,24 @@
    ],
    "week": [
     {
+     "name": "Ophé la bg",
+     "score": 14420,
+     "level": 31,
+     "prestige": 3
+    },
+    {
+     "name": "Landers2K",
+     "score": 7543,
+     "level": 35,
+     "prestige": 3
+    },
+    {
+     "name": "iop",
+     "score": 3186,
+     "level": 4,
+     "prestige": 0
+    },
+    {
      "name": "Werfty069",
      "score": 2501,
      "level": 27,
@@ -146,7 +170,7 @@
     {
      "name": "Jujukitkat",
      "score": 1743,
-     "level": 5,
+     "level": 6,
      "prestige": 0
     },
     {
@@ -226,7 +250,20 @@
      "prestige": 0
     }
    ],
-   "week": []
+   "week": [
+    {
+     "name": "iop",
+     "score": 4031,
+     "level": 4,
+     "prestige": 0
+    },
+    {
+     "name": "Jujukitkat",
+     "score": 3687,
+     "level": 6,
+     "prestige": 0
+    }
+   ]
   },
   "fusion": {
    "all": [
@@ -307,7 +344,13 @@
     {
      "name": "Jujukitkat",
      "score": 1463,
-     "level": 5,
+     "level": 7,
+     "prestige": 0
+    },
+    {
+     "name": "iop",
+     "score": 184,
+     "level": 4,
      "prestige": 0
     },
     {
@@ -320,5 +363,5 @@
   }
  },
  "boss": null,
- "updated": "2026-12-17T03:23+01:00"
+ "updated": "2026-12-17T17:33+01:00"
 }
