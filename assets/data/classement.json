@@ -12,7 +12,7 @@
     {
      "name": "Ophé la bg",
      "score": 18932,
-     "level": 31,
+     "level": 34,
      "prestige": 3
     },
     {
@@ -84,7 +84,7 @@
     {
      "name": "Ophé la bg",
      "score": 20548,
-     "level": 31,
+     "level": 34,
      "prestige": 3
     },
     {
@@ -145,8 +145,8 @@
    "week": [
     {
      "name": "Ophé la bg",
-     "score": 14420,
-     "level": 31,
+     "score": 16440,
+     "level": 34,
      "prestige": 3
     },
     {
@@ -204,7 +204,7 @@
     {
      "name": "Ophé la bg",
      "score": 5029,
-     "level": 31,
+     "level": 34,
      "prestige": 3
     },
     {
@@ -276,7 +276,7 @@
     {
      "name": "Ophé la bg",
      "score": 11354,
-     "level": 31,
+     "level": 34,
      "prestige": 3
     },
     {
@@ -343,8 +343,14 @@
     },
     {
      "name": "Ophé la bg",
-     "score": 2170,
-     "level": 31,
+     "score": 2220,
+     "level": 34,
+     "prestige": 3
+    },
+    {
+     "name": "Landers2K",
+     "score": 1708,
+     "level": 36,
      "prestige": 3
     },
     {
@@ -369,5 +375,5 @@
   }
  },
  "boss": null,
- "updated": "2026-12-17T22:12+01:00"
+ "updated": "2026-12-18T01:33+01:00"
 }
