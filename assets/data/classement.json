@@ -6,13 +6,13 @@
     {
      "name": "Landers2K",
      "score": 23701,
-     "level": 36,
+     "level": 39,
      "prestige": 3
     },
     {
      "name": "Ophé la bg",
      "score": 18932,
-     "level": 34,
+     "level": 39,
      "prestige": 3
     },
     {
@@ -84,7 +84,7 @@
     {
      "name": "Ophé la bg",
      "score": 20548,
-     "level": 34,
+     "level": 39,
      "prestige": 3
     },
     {
@@ -102,7 +102,7 @@
     {
      "name": "Landers2K",
      "score": 11083,
-     "level": 36,
+     "level": 39,
      "prestige": 3
     },
     {
@@ -146,13 +146,13 @@
     {
      "name": "Ophé la bg",
      "score": 16440,
-     "level": 34,
+     "level": 39,
      "prestige": 3
     },
     {
      "name": "Landers2K",
      "score": 7543,
-     "level": 36,
+     "level": 39,
      "prestige": 3
     },
     {
@@ -192,7 +192,7 @@
     {
      "name": "Landers2K",
      "score": 5190,
-     "level": 36,
+     "level": 39,
      "prestige": 3
     },
     {
@@ -203,8 +203,8 @@
     },
     {
      "name": "Ophé la bg",
-     "score": 5029,
-     "level": 34,
+     "score": 5116,
+     "level": 39,
      "prestige": 3
     },
     {
@@ -252,6 +252,12 @@
    ],
    "week": [
     {
+     "name": "Ophé la bg",
+     "score": 5116,
+     "level": 39,
+     "prestige": 3
+    },
+    {
      "name": "iop",
      "score": 4031,
      "level": 4,
@@ -260,7 +266,7 @@
     {
      "name": "Landers2K",
      "score": 3852,
-     "level": 36,
+     "level": 39,
      "prestige": 3
     },
     {
@@ -276,7 +282,7 @@
     {
      "name": "Ophé la bg",
      "score": 11354,
-     "level": 34,
+     "level": 39,
      "prestige": 3
     },
     {
@@ -294,7 +300,7 @@
     {
      "name": "Landers2K",
      "score": 3336,
-     "level": 36,
+     "level": 39,
      "prestige": 3
     },
     {
@@ -344,13 +350,13 @@
     {
      "name": "Ophé la bg",
      "score": 2220,
-     "level": 34,
+     "level": 39,
      "prestige": 3
     },
     {
      "name": "Landers2K",
      "score": 1708,
-     "level": 36,
+     "level": 39,
      "prestige": 3
     },
     {
@@ -375,5 +381,5 @@
   }
  },
  "boss": null,
- "updated": "2026-12-18T01:33+01:00"
+ "updated": "2026-12-18T19:53+01:00"
 }
