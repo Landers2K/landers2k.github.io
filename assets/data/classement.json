@@ -12,7 +12,7 @@
     {
      "name": "Ophé la bg",
      "score": 18932,
-     "level": 39,
+     "level": 44,
      "prestige": 3
     },
     {
@@ -66,6 +66,12 @@
    ],
    "week": [
     {
+     "name": "Ophé la bg",
+     "score": 2920,
+     "level": 44,
+     "prestige": 3
+    },
+    {
      "name": "Jujukitkat",
      "score": 156,
      "level": 6,
@@ -84,7 +90,7 @@
     {
      "name": "Ophé la bg",
      "score": 20548,
-     "level": 39,
+     "level": 44,
      "prestige": 3
     },
     {
@@ -146,7 +152,7 @@
     {
      "name": "Ophé la bg",
      "score": 16440,
-     "level": 39,
+     "level": 44,
      "prestige": 3
     },
     {
@@ -204,7 +210,7 @@
     {
      "name": "Ophé la bg",
      "score": 5116,
-     "level": 39,
+     "level": 44,
      "prestige": 3
     },
     {
@@ -254,7 +260,7 @@
     {
      "name": "Ophé la bg",
      "score": 5116,
-     "level": 39,
+     "level": 44,
      "prestige": 3
     },
     {
@@ -281,14 +287,14 @@
    "all": [
     {
      "name": "Ophé la bg",
-     "score": 11354,
-     "level": 39,
+     "score": 11869,
+     "level": 44,
      "prestige": 3
     },
     {
      "name": "Manu",
      "score": 7904,
-     "level": 37,
+     "level": 39,
      "prestige": 0
     },
     {
@@ -342,16 +348,16 @@
    ],
    "week": [
     {
-     "name": "Manu",
-     "score": 7904,
-     "level": 37,
-     "prestige": 0
+     "name": "Ophé la bg",
+     "score": 11869,
+     "level": 44,
+     "prestige": 3
     },
     {
-     "name": "Ophé la bg",
-     "score": 2220,
+     "name": "Manu",
+     "score": 7904,
      "level": 39,
-     "prestige": 3
+     "prestige": 0
     },
     {
      "name": "Landers2K",
@@ -381,5 +387,5 @@
   }
  },
  "boss": null,
- "updated": "2026-12-18T19:53+01:00"
+ "updated": "2026-12-19T15:09+01:00"
 }
