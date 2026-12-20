@@ -12,7 +12,7 @@
     {
      "name": "Ophé la bg",
      "score": 18932,
-     "level": 48,
+     "level": 49,
      "prestige": 3
     },
     {
@@ -68,8 +68,14 @@
     {
      "name": "Ophé la bg",
      "score": 2920,
-     "level": 48,
+     "level": 49,
      "prestige": 3
+    },
+    {
+     "name": "Manu",
+     "score": 1135,
+     "level": 42,
+     "prestige": 0
     },
     {
      "name": "Jujukitkat",
@@ -90,7 +96,7 @@
     {
      "name": "Ophé la bg",
      "score": 20548,
-     "level": 48,
+     "level": 49,
      "prestige": 3
     },
     {
@@ -152,7 +158,7 @@
     {
      "name": "Ophé la bg",
      "score": 16875,
-     "level": 48,
+     "level": 49,
      "prestige": 3
     },
     {
@@ -177,6 +183,12 @@
      "name": "Jujukitkat",
      "score": 1743,
      "level": 6,
+     "prestige": 0
+    },
+    {
+     "name": "Manu",
+     "score": 1407,
+     "level": 42,
      "prestige": 0
     },
     {
@@ -210,7 +222,7 @@
     {
      "name": "Ophé la bg",
      "score": 5135,
-     "level": 48,
+     "level": 49,
      "prestige": 3
     },
     {
@@ -260,7 +272,7 @@
     {
      "name": "Ophé la bg",
      "score": 5135,
-     "level": 48,
+     "level": 49,
      "prestige": 3
     },
     {
@@ -286,6 +298,12 @@
      "score": 3317,
      "level": 4,
      "prestige": 0
+    },
+    {
+     "name": "Manu",
+     "score": 2500,
+     "level": 42,
+     "prestige": 0
     }
    ]
   },
@@ -294,13 +312,13 @@
     {
      "name": "Ophé la bg",
      "score": 11869,
-     "level": 48,
+     "level": 49,
      "prestige": 3
     },
     {
      "name": "Manu",
      "score": 7904,
-     "level": 39,
+     "level": 42,
      "prestige": 0
     },
     {
@@ -356,13 +374,13 @@
     {
      "name": "Ophé la bg",
      "score": 11869,
-     "level": 48,
+     "level": 49,
      "prestige": 3
     },
     {
      "name": "Manu",
      "score": 7904,
-     "level": 39,
+     "level": 42,
      "prestige": 0
     },
     {
@@ -399,5 +417,5 @@
   }
  },
  "boss": null,
- "updated": "2026-12-20T14:18+01:00"
+ "updated": "2026-12-20T19:20+01:00"
 }
