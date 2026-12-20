@@ -12,7 +12,7 @@
     {
      "name": "Ophé la bg",
      "score": 18932,
-     "level": 44,
+     "level": 48,
      "prestige": 3
     },
     {
@@ -68,7 +68,7 @@
     {
      "name": "Ophé la bg",
      "score": 2920,
-     "level": 44,
+     "level": 48,
      "prestige": 3
     },
     {
@@ -90,7 +90,7 @@
     {
      "name": "Ophé la bg",
      "score": 20548,
-     "level": 44,
+     "level": 48,
      "prestige": 3
     },
     {
@@ -152,7 +152,7 @@
     {
      "name": "Ophé la bg",
      "score": 16875,
-     "level": 44,
+     "level": 48,
      "prestige": 3
     },
     {
@@ -210,7 +210,7 @@
     {
      "name": "Ophé la bg",
      "score": 5116,
-     "level": 44,
+     "level": 48,
      "prestige": 3
     },
     {
@@ -260,7 +260,7 @@
     {
      "name": "Ophé la bg",
      "score": 5116,
-     "level": 44,
+     "level": 48,
      "prestige": 3
     },
     {
@@ -280,6 +280,12 @@
      "score": 3687,
      "level": 6,
      "prestige": 0
+    },
+    {
+     "name": "Yuki",
+     "score": 3317,
+     "level": 4,
+     "prestige": 0
     }
    ]
   },
@@ -288,7 +294,7 @@
     {
      "name": "Ophé la bg",
      "score": 11869,
-     "level": 44,
+     "level": 48,
      "prestige": 3
     },
     {
@@ -350,7 +356,7 @@
     {
      "name": "Ophé la bg",
      "score": 11869,
-     "level": 44,
+     "level": 48,
      "prestige": 3
     },
     {
@@ -372,6 +378,12 @@
      "prestige": 0
     },
     {
+     "name": "Yuki",
+     "score": 1351,
+     "level": 4,
+     "prestige": 0
+    },
+    {
      "name": "iop",
      "score": 184,
      "level": 4,
@@ -387,5 +399,5 @@
   }
  },
  "boss": null,
- "updated": "2026-12-19T23:07+01:00"
+ "updated": "2026-12-20T01:56+01:00"
 }
