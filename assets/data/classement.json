@@ -123,10 +123,10 @@
      "prestige": 0
     },
     {
-     "name": "Neo",
-     "score": 3307,
+     "name": "Manu",
+     "score": 4828,
      "level": 22,
-     "prestige": 0
+     "prestige": 1
     }
    ],
    "week": [
@@ -138,8 +138,8 @@
     },
     {
      "name": "Manu",
-     "score": 1467,
-     "level": 16,
+     "score": 4828,
+     "level": 22,
      "prestige": 1
     },
     {
@@ -216,8 +216,8 @@
    "week": [
     {
      "name": "Manu",
-     "score": 3185,
-     "level": 16,
+     "score": 4233,
+     "level": 22,
      "prestige": 1
     }
    ]
@@ -233,7 +233,7 @@
     {
      "name": "Manu",
      "score": 7904,
-     "level": 16,
+     "level": 22,
      "prestige": 1
     },
     {
@@ -288,13 +288,13 @@
    "week": [
     {
      "name": "Manu",
-     "score": 7594,
-     "level": 16,
+     "score": 7865,
+     "level": 22,
      "prestige": 1
     },
     {
      "name": "Ophé la bg",
-     "score": 2083,
+     "score": 2738,
      "level": 50,
      "prestige": 3
     }
@@ -302,5 +302,5 @@
   }
  },
  "boss": null,
- "updated": "2026-12-21T19:55+01:00"
+ "updated": "2026-12-21T21:28+01:00"
 }
