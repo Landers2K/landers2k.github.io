@@ -1,5 +1,5 @@
 {
- "week": "w2972",
+ "week": "w2973",
  "modes": {
   "arcade": {
    "all": [
@@ -64,32 +64,7 @@
      "prestige": 1
     }
    ],
-   "week": [
-    {
-     "name": "Ophé la bg",
-     "score": 2920,
-     "level": 49,
-     "prestige": 3
-    },
-    {
-     "name": "Manu",
-     "score": 1135,
-     "level": 45,
-     "prestige": 0
-    },
-    {
-     "name": "Jujukitkat",
-     "score": 156,
-     "level": 6,
-     "prestige": 0
-    },
-    {
-     "name": "iop",
-     "score": 85,
-     "level": 4,
-     "prestige": 0
-    }
-   ]
+   "week": []
   },
   "rain": {
    "all": [
@@ -154,56 +129,7 @@
      "prestige": 0
     }
    ],
-   "week": [
-    {
-     "name": "Ophé la bg",
-     "score": 16875,
-     "level": 49,
-     "prestige": 3
-    },
-    {
-     "name": "Landers2K",
-     "score": 7543,
-     "level": 46,
-     "prestige": 3
-    },
-    {
-     "name": "iop",
-     "score": 3186,
-     "level": 4,
-     "prestige": 0
-    },
-    {
-     "name": "Werfty069",
-     "score": 2501,
-     "level": 27,
-     "prestige": 0
-    },
-    {
-     "name": "Jujukitkat",
-     "score": 1743,
-     "level": 6,
-     "prestige": 0
-    },
-    {
-     "name": "Manu",
-     "score": 1407,
-     "level": 45,
-     "prestige": 0
-    },
-    {
-     "name": "JOUEUR3824",
-     "score": 1027,
-     "level": 1,
-     "prestige": 0
-    },
-    {
-     "name": "Davut kaan",
-     "score": 480,
-     "level": 21,
-     "prestige": 0
-    }
-   ]
+   "week": []
   },
   "chrono": {
    "all": [
@@ -268,44 +194,7 @@
      "prestige": 0
     }
    ],
-   "week": [
-    {
-     "name": "Ophé la bg",
-     "score": 5135,
-     "level": 49,
-     "prestige": 3
-    },
-    {
-     "name": "iop",
-     "score": 4031,
-     "level": 4,
-     "prestige": 0
-    },
-    {
-     "name": "Landers2K",
-     "score": 3852,
-     "level": 46,
-     "prestige": 3
-    },
-    {
-     "name": "Jujukitkat",
-     "score": 3687,
-     "level": 6,
-     "prestige": 0
-    },
-    {
-     "name": "Yuki",
-     "score": 3317,
-     "level": 4,
-     "prestige": 0
-    },
-    {
-     "name": "Manu",
-     "score": 3262,
-     "level": 45,
-     "prestige": 0
-    }
-   ]
+   "week": []
   },
   "fusion": {
    "all": [
@@ -372,50 +261,14 @@
    ],
    "week": [
     {
-     "name": "Ophé la bg",
-     "score": 11869,
-     "level": 49,
-     "prestige": 3
-    },
-    {
      "name": "Manu",
-     "score": 7904,
+     "score": 1867,
      "level": 45,
-     "prestige": 0
-    },
-    {
-     "name": "Landers2K",
-     "score": 1708,
-     "level": 46,
-     "prestige": 3
-    },
-    {
-     "name": "Jujukitkat",
-     "score": 1463,
-     "level": 7,
-     "prestige": 0
-    },
-    {
-     "name": "Yuki",
-     "score": 1351,
-     "level": 4,
-     "prestige": 0
-    },
-    {
-     "name": "iop",
-     "score": 184,
-     "level": 4,
-     "prestige": 0
-    },
-    {
-     "name": "Davut kaan",
-     "score": 61,
-     "level": 21,
      "prestige": 0
     }
    ]
   }
  },
  "boss": null,
- "updated": "2026-12-20T23:22+01:00"
+ "updated": "2026-12-21T03:01+01:00"
 }
