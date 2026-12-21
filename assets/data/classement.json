@@ -111,6 +111,12 @@
      "prestige": 0
     },
     {
+     "name": "Manu",
+     "score": 7019,
+     "level": 25,
+     "prestige": 1
+    },
+    {
      "name": "Babulior",
      "score": 6949,
      "level": 32,
@@ -121,12 +127,6 @@
      "score": 6681,
      "level": 2,
      "prestige": 0
-    },
-    {
-     "name": "Manu",
-     "score": 5147,
-     "level": 23,
-     "prestige": 1
     }
    ],
    "week": [
@@ -138,8 +138,8 @@
     },
     {
      "name": "Manu",
-     "score": 5147,
-     "level": 23,
+     "score": 7019,
+     "level": 25,
      "prestige": 1
     },
     {
@@ -217,8 +217,14 @@
     {
      "name": "Manu",
      "score": 4233,
-     "level": 23,
+     "level": 25,
      "prestige": 1
+    },
+    {
+     "name": "Gab",
+     "score": 1080,
+     "level": 1,
+     "prestige": 0
     }
    ]
   },
@@ -233,7 +239,7 @@
     {
      "name": "Manu",
      "score": 7904,
-     "level": 23,
+     "level": 25,
      "prestige": 1
     },
     {
@@ -289,7 +295,7 @@
     {
      "name": "Manu",
      "score": 7865,
-     "level": 23,
+     "level": 25,
      "prestige": 1
     },
     {
@@ -297,10 +303,16 @@
      "score": 2738,
      "level": 50,
      "prestige": 3
+    },
+    {
+     "name": "Gab",
+     "score": 31,
+     "level": 1,
+     "prestige": 0
     }
    ]
   }
  },
  "boss": null,
- "updated": "2026-12-21T21:58+01:00"
+ "updated": "2026-12-21T22:28+01:00"
 }
