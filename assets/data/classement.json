@@ -12,7 +12,7 @@
     {
      "name": "Ophé la bg",
      "score": 18932,
-     "level": 49,
+     "level": 50,
      "prestige": 3
     },
     {
@@ -71,7 +71,7 @@
     {
      "name": "Ophé la bg",
      "score": 20548,
-     "level": 49,
+     "level": 50,
      "prestige": 3
     },
     {
@@ -129,7 +129,26 @@
      "prestige": 0
     }
    ],
-   "week": []
+   "week": [
+    {
+     "name": "Ophé la bg",
+     "score": 10504,
+     "level": 50,
+     "prestige": 3
+    },
+    {
+     "name": "Manu",
+     "score": 1467,
+     "level": 16,
+     "prestige": 1
+    },
+    {
+     "name": "JOUEUR8923",
+     "score": 682,
+     "level": 1,
+     "prestige": 0
+    }
+   ]
   },
   "chrono": {
    "all": [
@@ -148,7 +167,7 @@
     {
      "name": "Ophé la bg",
      "score": 5135,
-     "level": 49,
+     "level": 50,
      "prestige": 3
     },
     {
@@ -194,21 +213,28 @@
      "prestige": 0
     }
    ],
-   "week": []
+   "week": [
+    {
+     "name": "Manu",
+     "score": 3185,
+     "level": 16,
+     "prestige": 1
+    }
+   ]
   },
   "fusion": {
    "all": [
     {
      "name": "Ophé la bg",
      "score": 11869,
-     "level": 49,
+     "level": 50,
      "prestige": 3
     },
     {
      "name": "Manu",
      "score": 7904,
-     "level": 45,
-     "prestige": 0
+     "level": 16,
+     "prestige": 1
     },
     {
      "name": "Tony",
@@ -262,13 +288,19 @@
    "week": [
     {
      "name": "Manu",
-     "score": 1867,
-     "level": 45,
-     "prestige": 0
+     "score": 7594,
+     "level": 16,
+     "prestige": 1
+    },
+    {
+     "name": "Ophé la bg",
+     "score": 2083,
+     "level": 50,
+     "prestige": 3
     }
    ]
   }
  },
  "boss": null,
- "updated": "2026-12-21T03:01+01:00"
+ "updated": "2026-12-21T19:55+01:00"
 }
