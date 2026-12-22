@@ -6,14 +6,14 @@
     {
      "name": "Landers2K",
      "score": 23701,
-     "level": 46,
+     "level": 48,
      "prestige": 3
     },
     {
      "name": "Ophé la bg",
      "score": 18932,
-     "level": 50,
-     "prestige": 3
+     "level": 5,
+     "prestige": 4
     },
     {
      "name": "Taii",
@@ -64,15 +64,22 @@
      "prestige": 1
     }
    ],
-   "week": []
+   "week": [
+    {
+     "name": "Ophé la bg",
+     "score": 1784,
+     "level": 5,
+     "prestige": 4
+    }
+   ]
   },
   "rain": {
    "all": [
     {
      "name": "Ophé la bg",
      "score": 20548,
-     "level": 50,
-     "prestige": 3
+     "level": 5,
+     "prestige": 4
     },
     {
      "name": "Bhoulia",
@@ -89,7 +96,7 @@
     {
      "name": "Landers2K",
      "score": 11083,
-     "level": 46,
+     "level": 48,
      "prestige": 3
     },
     {
@@ -133,8 +140,8 @@
     {
      "name": "Ophé la bg",
      "score": 10504,
-     "level": 50,
-     "prestige": 3
+     "level": 5,
+     "prestige": 4
     },
     {
      "name": "Manu",
@@ -155,7 +162,7 @@
     {
      "name": "Landers2K",
      "score": 5190,
-     "level": 46,
+     "level": 48,
      "prestige": 3
     },
     {
@@ -167,8 +174,8 @@
     {
      "name": "Ophé la bg",
      "score": 5135,
-     "level": 50,
-     "prestige": 3
+     "level": 5,
+     "prestige": 4
     },
     {
      "name": "bosnawi18",
@@ -215,10 +222,22 @@
    ],
    "week": [
     {
+     "name": "Ophé la bg",
+     "score": 4558,
+     "level": 5,
+     "prestige": 4
+    },
+    {
      "name": "Manu",
      "score": 4233,
      "level": 27,
      "prestige": 1
+    },
+    {
+     "name": "Rahim",
+     "score": 2264,
+     "level": 2,
+     "prestige": 0
     },
     {
      "name": "Gab",
@@ -233,8 +252,8 @@
     {
      "name": "Ophé la bg",
      "score": 12567,
-     "level": 50,
-     "prestige": 3
+     "level": 5,
+     "prestige": 4
     },
     {
      "name": "Manu",
@@ -251,7 +270,7 @@
     {
      "name": "Landers2K",
      "score": 3336,
-     "level": 46,
+     "level": 48,
      "prestige": 3
     },
     {
@@ -295,8 +314,8 @@
     {
      "name": "Ophé la bg",
      "score": 12567,
-     "level": 50,
-     "prestige": 3
+     "level": 5,
+     "prestige": 4
     },
     {
      "name": "Manu",
@@ -314,5 +333,5 @@
   }
  },
  "boss": null,
- "updated": "2026-12-21T22:58+01:00"
+ "updated": "2026-12-22T02:23+01:00"
 }
