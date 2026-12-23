@@ -120,7 +120,7 @@
     {
      "name": "Manu",
      "score": 8284,
-     "level": 36,
+     "level": 39,
      "prestige": 1
     },
     {
@@ -146,7 +146,7 @@
     {
      "name": "Manu",
      "score": 8284,
-     "level": 36,
+     "level": 39,
      "prestige": 1
     },
     {
@@ -230,13 +230,19 @@
     {
      "name": "Manu",
      "score": 4233,
-     "level": 36,
+     "level": 39,
      "prestige": 1
     },
     {
      "name": "Rahim",
      "score": 2264,
      "level": 2,
+     "prestige": 0
+    },
+    {
+     "name": "Simay",
+     "score": 1666,
+     "level": 1,
      "prestige": 0
     },
     {
@@ -258,7 +264,7 @@
     {
      "name": "Manu",
      "score": 7904,
-     "level": 36,
+     "level": 39,
      "prestige": 1
     },
     {
@@ -320,7 +326,7 @@
     {
      "name": "Manu",
      "score": 7865,
-     "level": 36,
+     "level": 39,
      "prestige": 1
     },
     {
@@ -333,5 +339,5 @@
   }
  },
  "boss": null,
- "updated": "2026-12-23T10:57+01:00"
+ "updated": "2026-12-23T18:15+01:00"
 }
