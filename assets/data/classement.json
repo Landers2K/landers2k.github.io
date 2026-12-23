@@ -6,8 +6,8 @@
     {
      "name": "Landers2K",
      "score": 23701,
-     "level": 48,
-     "prestige": 3
+     "level": 43,
+     "prestige": 4
     },
     {
      "name": "Ophé la bg",
@@ -96,8 +96,8 @@
     {
      "name": "Landers2K",
      "score": 11083,
-     "level": 48,
-     "prestige": 3
+     "level": 43,
+     "prestige": 4
     },
     {
      "name": "clem clem",
@@ -150,6 +150,12 @@
      "prestige": 1
     },
     {
+     "name": "Landers2K",
+     "score": 3151,
+     "level": 43,
+     "prestige": 4
+    },
+    {
      "name": "JOUEUR8923",
      "score": 682,
      "level": 1,
@@ -162,8 +168,8 @@
     {
      "name": "Landers2K",
      "score": 5190,
-     "level": 48,
-     "prestige": 3
+     "level": 43,
+     "prestige": 4
     },
     {
      "name": "MLDS",
@@ -222,6 +228,12 @@
    ],
    "week": [
     {
+     "name": "Landers2K",
+     "score": 4572,
+     "level": 43,
+     "prestige": 4
+    },
+    {
      "name": "Ophé la bg",
      "score": 4558,
      "level": 14,
@@ -276,8 +288,8 @@
     {
      "name": "Landers2K",
      "score": 3336,
-     "level": 48,
-     "prestige": 3
+     "level": 43,
+     "prestige": 4
     },
     {
      "name": "Bhoulia",
@@ -330,6 +342,12 @@
      "prestige": 1
     },
     {
+     "name": "Landers2K",
+     "score": 3237,
+     "level": 43,
+     "prestige": 4
+    },
+    {
      "name": "Gab",
      "score": 31,
      "level": 1,
@@ -339,5 +357,5 @@
   }
  },
  "boss": null,
- "updated": "2026-12-23T18:15+01:00"
+ "updated": "2026-12-23T22:57+01:00"
 }
