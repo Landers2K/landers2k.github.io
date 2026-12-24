@@ -24,8 +24,8 @@
     {
      "name": "MLDS",
      "score": 15611,
-     "level": 49,
-     "prestige": 5
+     "level": 7,
+     "prestige": 6
     },
     {
      "name": "bosnawi18",
@@ -80,8 +80,8 @@
     {
      "name": "MLDS",
      "score": 1346,
-     "level": 49,
-     "prestige": 5
+     "level": 7,
+     "prestige": 6
     }
    ]
   },
@@ -102,8 +102,8 @@
     {
      "name": "MLDS",
      "score": 17266,
-     "level": 49,
-     "prestige": 5
+     "level": 7,
+     "prestige": 6
     },
     {
      "name": "Landers2K",
@@ -132,7 +132,7 @@
     {
      "name": "Manu",
      "score": 8284,
-     "level": 42,
+     "level": 43,
      "prestige": 1
     },
     {
@@ -152,8 +152,8 @@
     {
      "name": "MLDS",
      "score": 11507,
-     "level": 49,
-     "prestige": 5
+     "level": 7,
+     "prestige": 6
     },
     {
      "name": "Ophé la bg",
@@ -164,7 +164,7 @@
     {
      "name": "Manu",
      "score": 8284,
-     "level": 42,
+     "level": 43,
      "prestige": 1
     },
     {
@@ -192,8 +192,8 @@
     {
      "name": "MLDS",
      "score": 5184,
-     "level": 49,
-     "prestige": 5
+     "level": 7,
+     "prestige": 6
     },
     {
      "name": "Ophé la bg",
@@ -248,8 +248,8 @@
     {
      "name": "MLDS",
      "score": 4993,
-     "level": 49,
-     "prestige": 5
+     "level": 7,
+     "prestige": 6
     },
     {
      "name": "Landers2K",
@@ -266,7 +266,7 @@
     {
      "name": "Manu",
      "score": 4233,
-     "level": 42,
+     "level": 43,
      "prestige": 1
     },
     {
@@ -306,7 +306,7 @@
     {
      "name": "Manu",
      "score": 7904,
-     "level": 42,
+     "level": 43,
      "prestige": 1
     },
     {
@@ -330,8 +330,8 @@
     {
      "name": "MLDS",
      "score": 2966,
-     "level": 49,
-     "prestige": 5
+     "level": 7,
+     "prestige": 6
     },
     {
      "name": "Neo",
@@ -368,7 +368,7 @@
     {
      "name": "Manu",
      "score": 7865,
-     "level": 42,
+     "level": 43,
      "prestige": 1
     },
     {
@@ -380,8 +380,8 @@
     {
      "name": "MLDS",
      "score": 775,
-     "level": 49,
-     "prestige": 5
+     "level": 7,
+     "prestige": 6
     },
     {
      "name": "Gab",
@@ -393,5 +393,5 @@
   }
  },
  "boss": null,
- "updated": "2026-12-24T21:03+01:00"
+ "updated": "2026-12-24T21:33+01:00"
 }
