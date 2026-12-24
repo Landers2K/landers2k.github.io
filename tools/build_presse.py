@@ -17,7 +17,7 @@ FACTS = [
     ("Jeu", "Don’t Tap Red"),
     ("Développeur", "LNDRS Studio, le studio indépendant de Landers2K (France)"),
     ("Sortie", "21 octobre 2026 sur iPhone · 22 octobre 2026 sur Android · 11 novembre 2026 sur iPad et iPhone Duo (version 3.0.2)"),
-    ("Version actuelle", "3.1 (novembre 2026)"),
+    ("Version actuelle", "3.1.4 (décembre 2026)"),
     ("Plateformes", "iPhone, iPhone Duo et iPad (App Store), téléphones et tablettes Android (Google Play)"),
     ("Prix", "Gratuit, achats intégrés facultatifs"),
     ("Langues", "Français et anglais"),
@@ -28,7 +28,7 @@ FACTS_EN = [
     ("Game", "Don't Tap Red"),
     ("Developer", "LNDRS Studio, Landers2K’s independent studio (France)"),
     ("Release date", "October 21, 2026 on iPhone · October 22, 2026 on Android · November 11, 2026 on iPad and iPhone Duo (version 3.0.2)"),
-    ("Current version", "3.1 (November 2026)"),
+    ("Current version", "3.1.4 (December 2026)"),
     ("Platforms", "iPhone, iPhone Duo and iPad (App Store), Android phones and tablets (Google Play)"),
     ("Price", "Free to play, optional in-app purchases"),
     ("Languages", "French and English"),
@@ -48,16 +48,16 @@ LONG_EN = [
 FEATURES = [
     ("5 modes de jeu", "Arcade, Rain, Chrono, Fusion et Événement&nbsp;: des combos, des cubes qui tombent du ciel, 60&nbsp;secondes chrono, un tonneau où fusionner les cubes jusqu’au cube d’or, et des boss."),
     ("Boss communautaires", "À chaque saison, un boss géant que tous les joueurs attaquent ensemble pendant une semaine, en direct&nbsp;: Le Cube Noir en novembre, puis Le Cadeau Piégé du 4 au 10&nbsp;janvier 2027."),
-    ("Pass de saison", "Un nouveau pass chaque mois, avec son propre thème&nbsp;: Espace, Mythologie, Royaume de glace, Nouvel An chinois… 30&nbsp;niveaux, une piste gratuite et une piste Premium, 6&nbsp;skins dont un skin animé et des titres."),
+    ("Pass de saison", "Un nouveau pass chaque mois, avec son propre thème&nbsp;: Espace, Mythologie, Royaume de glace, Nouvel An chinois… 30&nbsp;niveaux, une piste gratuite avec 10&nbsp;cadeaux et une piste Premium, 6&nbsp;skins dont un skin animé et des titres."),
     ("Niveaux et Prestiges", "50&nbsp;niveaux, puis des Prestiges avec emblèmes et skins exclusifs."),
     ("Classements et amis", "Mondial, de la semaine et du mois, avec des récompenses, et entre amis. Inviter un ami rapporte 100&nbsp;gems à chacun."),
     ("192 skins", "Classiques, premium animés, Originals, de saison, de pass et de Prestige&nbsp;: néon, glace, lave, galaxie, diamant… chacun avec sa propre animation dessinée quand on touche un cube."),
     ("Missions et titres", "Missions du jour et de la semaine, plus de 50&nbsp;titres et un cadeau chaque jour."),
-    ("Noël dans le jeu", "Du 20&nbsp;décembre au 2&nbsp;janvier&nbsp;: accueil aux couleurs de Noël, missions de Noël avec des skins gratuits à gagner, 12&nbsp;skins de saison et un pack Originals de Noël en édition limitée."),
+    ("Noël dans le jeu", "Un calendrier de l’Avent avec un cadeau par jour, puis, du 20&nbsp;décembre au 2&nbsp;janvier&nbsp;: accueil aux couleurs de Noël, missions de Noël avec des skins gratuits à gagner, 12&nbsp;skins de saison et un pack Originals de Noël en édition limitée."),
     ("Des saisons", "Halloween, Noël, Saint-Valentin, Pâques&nbsp;: skins et missions en édition limitée."),
     ("Parties rapides", "Quelques minutes suffisent&nbsp;: parfait pour une pause."),
 ]
-NEWS = "Nouveau dans la <b>version 3.1</b>&nbsp;: <b>chaque skin a sa propre animation dessinée</b> quand on touche un cubequand on touche un cube, plus de 150&nbsp;animations au total.nbsp;: 192&nbsp;animations au total. Les effets de tap quittent la boutique STYLE et ceux qui en avaient acheté sont remboursés automatiquement. Depuis la 3.0.5, le Pass de saison change de décor chaque mois et la progression se synchronise entre iPhone et iPad. Toujours là&nbsp;: le mode <b>Fusion</b> (3.0.2), le jeu sur <b>iPad</b> et <b>iPhone Duo</b>, et <b>inviter un ami</b> rapporte 100&nbsp;gems à chacun."
+NEWS = "Nouveau dans la <b>version 3.1.4</b> (10&nbsp;décembre 2026)&nbsp;: en Fusion, le <b>cube d’or</b> rapporte 2&nbsp;500&nbsp;points puis s’envole et la partie continue&nbsp;; en réussir 5 dans la même partie donne le titre mythique « L’IMPOSSIBLE ». En décembre&nbsp;: un <b>calendrier de l’Avent</b> avec un cadeau chaque jour, un <b>Pass de saison redessiné</b> avec 10&nbsp;cadeaux gratuits, et XP et coins doublés pour tous les joueurs les 24 et 25&nbsp;décembre. Depuis la 3.1, <b>chaque skin a sa propre animation dessinée</b> quand on touche un cube&nbsp;: 192&nbsp;animations au total. Toujours là&nbsp;: le jeu sur <b>iPad</b> et <b>iPhone Duo</b>, et <b>inviter un ami</b> rapporte 100&nbsp;gems à chacun."
 CONTACT = "donttapred.contact@gmail.com"
 # « Ils en parlent » : un article par ligne, le plus récent en premier
 COVERAGE = [
@@ -79,6 +79,7 @@ MEDIA_LIST = [
 ]
 SHOTS = [
     ("capture-10-accueil-noel.png", "Accueil aux couleurs de Noël"),
+    ("capture-14-calendrier-avent.png", "Calendrier de l’Avent"),
     ("capture-11-pass-de-saison.png", "Pass de saison de décembre (Mythologie)"),
     ("capture-12-skins-premium.png", "Skins premium animés"),
     ("capture-13-animation-toucher.png", "Animations au toucher (version 3.1)"),

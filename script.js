@@ -1348,10 +1348,11 @@ const CONFIG = {
     blue_poseidon: { a1: '#0EA5E9', a2: '#FDE68A', rim: '#7DD3FC', glint: '#FDE68A', shine: 2.2, pulse: 1.6, flow: '#67E8F9', parts: ['#FFFFFF', '#BAE6FD', '#7DD3FC', '#FDE68A'] },
     blue_icedragon: { a1: '#0EA5E9', a2: '#FDE68A', rim: '#BAE6FD', glint: '#E0F2FE', shine: 2.0, pulse: 1.6, flow: '#E0F2FE', star: true, parts: ['#FFFFFF', '#E0F2FE', '#7DD3FC'] },
     blue_dragon: { a1: '#0EA5E9', a2: '#FDE68A', rim: '#93C5FD', glint: '#FDE68A', shine: 2.0, pulse: 1.6, flow: '#93C5FD', star: true, parts: ['#FFFFFF', '#BFDBFE', '#60A5FA', '#FDE68A'] },
+    blue_mosasaurus: { a1: '#0EA5E9', a2: '#FDE68A', rim: '#93C5FD', glint: '#E0F2FE', shine: 2.2, pulse: 1.6, flow: '#7DD3FC', parts: ['#FFFFFF', '#BAE6FD', '#7DD3FC', '#38BDF8'] },
   };
   const rand = (a, b) => a + Math.random() * (b - a);
   const animSkin = img => {
-    const m = /\/pass\/(blue_(?:pioneer|poseidon|icedragon|dragon))\.(?:avif|png|jpg)/.exec(img.getAttribute('src') || '');
+    const m = /\/pass\/(blue_(?:pioneer|poseidon|icedragon|dragon|mosasaurus))\.(?:avif|png|jpg)/.exec(img.getAttribute('src') || '');
     if (!m || img.closest('.askin')) return;
     const fx = SKIN_FX[m[1]];
     const src = img.currentSrc || img.src;
@@ -2277,8 +2278,11 @@ const CONFIG = {
       bar.setAttribute('role', 'status');
       const boss = EN ? '/dont-tap-red/en/#boss' : '/dont-tap-red/#boss';
       const msg = document.createElement('span');
-      msg.textContent = inGame
-        ? tr('🎄 C’est Noël dans Don’t Tap Red ! ', '🎄 It’s Christmas in Don’t Tap Red! ')
+      // Les 24 et 25 décembre, le jeu double l'XP et les coins de tout le monde
+      const double = now.getMonth() === 11 && (now.getDate() === 24 || now.getDate() === 25);
+      msg.textContent = double
+        ? tr('🎄 XP et coins doublés dans le jeu les 24 et 25 décembre ! ', '🎄 Double XP and coins in the game on December 24 and 25! ')
+        : inGame ? tr('🎄 C’est Noël dans Don’t Tap Red ! ', '🎄 It’s Christmas in Don’t Tap Red! ')
         : tr('🎄 La saison de Noël arrive dans le jeu le 20 décembre. ', '🎄 Christmas comes to the game on December 20. ');
       const link = document.createElement('a');
       link.href = boss;

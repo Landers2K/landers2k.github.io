@@ -165,6 +165,8 @@ ACCUEIL = [
     ('<b class="dtr-tile-title">Mythologie</b>', '<b class="dtr-tile-title">Mythology</b>'),
     ('<b class="dtr-tile-title">Royaume de glace</b>', '<b class="dtr-tile-title">Ice Kingdom</b>'),
     ('<b class="dtr-tile-title">Nouvel An chinois</b>', '<b class="dtr-tile-title">Chinese New Year</b>'),
+    ('<span class="dtr-tile-kicker">Pass de mars</span>', '<span class="dtr-tile-kicker">March pass</span>'),
+    ('<b class="dtr-tile-title">Dinosaures</b>', '<b class="dtr-tile-title">Dinosaurs</b>'),
     ("data-potm-status>6 skins dont un skin animé, 6 titres</span>", "data-potm-status>6 skins including an animated one, 6 titles</span>"),
     ('<span class="dtr-tile-go">Voir les pass</span>', '<span class="dtr-tile-go">See the passes</span>'),
     ('<span class="dtr-tile-kicker">Classement en direct · Arcade</span>', '<span class="dtr-tile-kicker">Live leaderboard · Arcade</span>'),

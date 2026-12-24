@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..800&display=swap">
-  <link rel="stylesheet" href="/styles.css?v=24539b02c3">
+  <link rel="stylesheet" href="/styles.css?v=33c8992cac">
   <!-- Les cubes animés sont ajoutés par script.js : on les télécharge dès le début -->
   <link rel="preload" as="image" href="/assets/img/cube-blue.webp" type="image/webp">
   <link rel="preload" as="image" href="/assets/img/cube-red.webp" type="image/webp">
@@ -272,8 +272,17 @@
             <div class="news-body">
               <p class="news-date"><span class="news-tag" hidden></span><time datetime="2027-01-01">January 1, 2027</time></p>
               <h3>January Pass: Ice Kingdom</h3>
-              <p>6 ice skins, including an animated skin at level 30. Fully revealed on December 21.</p>
+              <p>6 ice skins, including an animated skin at level 30. On presale in the game since December 21.</p>
               <a class="link-arrow" href="#pass" data-pass-link="2027-01">See the pass</a>
+            </div>
+          </li>
+          <li class="news-item" data-date="2026-12-24" data-visual="/assets/img/news/boost-xp.avif /assets/img/noel/cube-red.png /assets/img/news/boost-coins.avif" style="--brand:#ff9f0a">
+            <img class="news-thumb" src="/assets/img/news/boost-coins.avif" alt="" width="64" height="64" loading="lazy" decoding="async">
+            <div class="news-body">
+              <p class="news-date"><span class="news-tag" hidden></span><time datetime="2026-12-24">December 24, 2026</time></p>
+              <h3>Double XP and coins for Christmas</h3>
+              <p>On December 24 and 25, XP ×2 and coins ×2 for every player, in every game. Nothing to turn on: just play.</p>
+              <a class="link-arrow" href="#telecharger">Download the game</a>
             </div>
           </li>
           <li class="news-item" data-date="2026-12-20" data-visual="/assets/img/noel/cube-red.png /assets/img/noel/cube-blue.png /assets/img/noel/cube-gold.png" style="--brand:#30d158">
@@ -281,7 +290,24 @@
             <div class="news-body">
               <p class="news-date"><span class="news-tag" hidden></span><time datetime="2026-12-20">December 20, 2026</time></p>
               <h3>The Christmas season</h3>
-              <p>The game gets into the Christmas spirit until January 2: a Christmas home screen and a Christmas Originals pack.</p>
+              <p>The game gets into the Christmas spirit until January 2: a Christmas home screen, missions with free skins to win and a Christmas Originals pack.</p>
+            </div>
+          </li>
+          <li class="news-item" data-date="2026-12-10" data-visual="/assets/img/cube-gold.png" style="--brand:#ffd60a">
+            <img class="news-thumb" src="/assets/img/cube-gold.webp" alt="" width="64" height="64" loading="lazy" decoding="async">
+            <div class="news-body">
+              <p class="news-date"><span class="news-tag" hidden></span><time datetime="2026-12-10">December 10, 2026</time></p>
+              <h3>Version 3.1.4: the gold cube flies away</h3>
+              <p>In Fusion, the gold cube is worth 2,500 points, then flies away and the game goes on. Make 5 in a single game to win the mythic title <b>“THE IMPOSSIBLE”</b>. And every game now earns you up to 7,500 coins based on your score.</p>
+              <a class="link-arrow" href="#modes">See the modes</a>
+            </div>
+          </li>
+          <li class="news-item" data-date="2026-12-01" data-visual="/assets/img/news/avent.avif" style="--brand:#ff375f">
+            <img class="news-thumb" src="/assets/img/news/avent.avif" alt="" width="64" height="64" loading="lazy" decoding="async">
+            <div class="news-body">
+              <p class="news-date"><span class="news-tag" hidden></span><time datetime="2026-12-01">December 1, 2026</time></p>
+              <h3>The Advent calendar</h3>
+              <p>A gift to find every day until Christmas: coins, gems, XP and bonuses. Missed some? You can open every past door until December 31.</p>
             </div>
           </li>
           <li class="news-item" data-date="2026-12-01" data-visual="/assets/img/pass/purple_pegasus.avif /assets/img/pass/blue_poseidon.avif /assets/img/pass/gold_zeus.avif" style="--brand:#ffd60a">
@@ -419,7 +445,7 @@
           <article class="step" data-glow="#ff375f">
             <p class="step-kicker"><span>03</span> Fusion</p>
             <h3>Merge up to the gold cube.</h3>
-            <p>Drop the cubes into the barrel: two identical cubes merge into a bigger one. Climb all the way to the <strong>gold cube</strong> without crossing the <strong>red line</strong>, with 3 bonuses to get you out of tight spots: <strong>Swap, Shake and the Smash hammer</strong>.</p>
+            <p>Drop the cubes into the barrel: two identical cubes merge into a bigger one. Climb all the way to the <strong>gold cube</strong> without crossing the <strong>red line</strong>, with 3 bonuses to get you out of tight spots: <strong>Swap, Shake and the Smash hammer</strong>. The gold cube is worth 2,500 points, flies away, and the game goes on: make 5 of them for the mythic title <strong>THE IMPOSSIBLE</strong>.</p>
           </article>
           <article class="step" data-glow="#e5e5ea">
             <p class="step-kicker"><span>04</span> Chrono</p>
@@ -550,13 +576,14 @@
         <header class="section-head">
           <p class="kicker reveal">Season Pass</p>
           <h2 class="section-title" id="pass-title" data-split>A new pass every month.<br><span class="muted">6 skins, 6 titles, 30 levels.</span></h2>
-          <p class="section-lead reveal">Level up just by playing: cubes destroyed, daily and weekly missions. The free pass gives you bonuses; premium unlocks the theme’s 6 skins, including an <strong>animated skin at level 30</strong>, and 6 titles to show next to your nickname. From the 21st of each month, the next pass is on presale.</p>
+          <p class="section-lead reveal">Level up just by playing: cubes destroyed, daily and weekly missions. The free pass gives you <strong>10 gifts</strong>, one every 3 levels, including a Pass Boost ×2 at level 3; premium unlocks the theme’s 6 skins, including an <strong>animated skin at level 30</strong>, and 6 titles to show next to your nickname. From the 21st of each month, the next pass is on presale.</p>
         </header>
         <div class="pass-tabs reveal" role="tablist" aria-label="Season passes">
           <button class="pass-tab" type="button" role="tab" id="pass-tab-2026-11" aria-controls="pass-2026-11" aria-selected="false" data-month="2026-11" style="--brand:#3b82f6"><img class="pass-tab-img" src="/assets/img/pass/blue_pioneer.avif" alt="" width="44" height="44"><span><b>November</b><small>Space</small></span></button>
           <button class="pass-tab" type="button" role="tab" id="pass-tab-2026-12" aria-controls="pass-2026-12" aria-selected="false" data-month="2026-12" style="--brand:#facc15"><img class="pass-tab-img" src="/assets/img/pass/blue_poseidon.avif" alt="" width="44" height="44"><span><b>December</b><small>Mythology</small></span></button>
           <button class="pass-tab" type="button" role="tab" id="pass-tab-2027-01" aria-controls="pass-2027-01" aria-selected="false" data-month="2027-01" style="--brand:#38bdf8"><img class="pass-tab-img" src="/assets/img/pass/blue_icedragon.avif" alt="" width="44" height="44"><span><b>January</b><small>Ice Kingdom</small></span></button>
           <button class="pass-tab" type="button" role="tab" id="pass-tab-2027-02" aria-controls="pass-2027-02" aria-selected="false" data-month="2027-02" style="--brand:#ef4444"><img class="pass-tab-img" src="/assets/img/pass/blue_dragon.avif" alt="" width="44" height="44"><span><b>February</b><small>Chinese New Year</small></span></button>
+          <button class="pass-tab" type="button" role="tab" id="pass-tab-2027-03" aria-controls="pass-2027-03" aria-selected="false" data-month="2027-03" style="--brand:#f59e0b"><img class="pass-tab-img" src="/assets/img/pass/blue_mosasaurus.avif" alt="" width="44" height="44"><span><b>March</b><small>Dinosaurs</small></span></button>
         </div>
         <div class="pass-panel" role="tabpanel" id="pass-2026-11" aria-labelledby="pass-tab-2026-11" data-month="2026-11" style="--brand:#3b82f6">
           <div class="pass-hero">
@@ -673,6 +700,35 @@
             </ul>
           </div>
         </div>
+        <div class="pass-panel" role="tabpanel" id="pass-2027-03" aria-labelledby="pass-tab-2027-03" data-month="2027-03" style="--brand:#f59e0b">
+          <div class="pass-hero">
+            <span class="pass-skin pass-skin-xl"><img src="/assets/img/pass/blue_mosasaurus.avif" alt="" width="240" height="240" loading="lazy" decoding="async"></span>
+            <p class="pass-hero-cap"><b>Abyss Mosasaurus</b><small>Level 30 · animated</small></p>
+          </div>
+          <div class="pass-main">
+            <div class="pass-head">
+              <p class="pass-status" data-pass-status>March pass</p>
+              <h3>Dinosaurs</h3>
+              <p class="pass-desc">Jungle raptor, storm pterodactyl, volcano triceratops, lava T-Rex… and an animated abyss mosasaurus at level 30.</p>
+              <p class="pass-teaser">The ground is shaking, something huge is coming… One skin is already revealed. The other 5 will be revealed on February 21.</p>
+            </div>
+            <ol class="pass-skins pass-track">
+              <li><span class="pass-skin"><img src="/assets/img/pass/green_raptor.avif" alt="" width="200" height="200" loading="lazy" decoding="async"></span><b>Jungle Raptor</b><small>Level 5</small></li>
+              <li><span class="pass-skin"><img src="/assets/img/pass/purple_pterodactyl.avif" alt="" width="200" height="200" loading="lazy" decoding="async"></span><b>Storm Pterodactyl</b><small>Level 10</small></li>
+              <li><span class="pass-skin"><img src="/assets/img/pass/gold_dinoegg.avif" alt="" width="200" height="200" loading="lazy" decoding="async"></span><b>Golden Dinosaur Egg</b><small>Level 15</small></li>
+              <li><span class="pass-skin"><img src="/assets/img/pass/orange_triceratops.avif" alt="" width="200" height="200" loading="lazy" decoding="async"></span><b>Volcano Triceratops</b><small>Level 20</small></li>
+              <li><span class="pass-skin"><img src="/assets/img/pass/red_trex.avif" alt="" width="200" height="200" loading="lazy" decoding="async"></span><b>Lava T-Rex</b><small>Level 25</small></li>
+            </ol>
+            <ul class="pass-titles" aria-label="The pass titles">
+              <li class="pt-vert">BÉBÉ DINO</li>
+              <li class="pt-bleu">CHASSEUR D’OS</li>
+              <li class="pt-violet">MAÎTRE RAPTOR</li>
+              <li class="pt-jaune">PALÉONTOLOGUE</li>
+              <li class="pt-rouge">ROI DES DINOS</li>
+              <li class="pt-blanc">TERREUR ABYSSALE</li>
+            </ul>
+          </div>
+        </div>
       </div>
     </section>
     <!-- ===================== Skins à débloquer ===================== -->
@@ -680,7 +736,7 @@
       <div class="wrap-wide">
         <header class="section-head">
           <p class="kicker reveal">Skins to unlock</p>
-          <h2 class="section-title" id="skins-title" data-split>Over 150 skins.<br><span class="muted">Each with its own animation.</span></h2>
+          <h2 class="section-title" id="skins-title" data-split>Over 190 skins.<br><span class="muted">Each with its own animation.</span></h2>
           <p class="section-lead reveal">Customize every one of your cubes: classic skins with the coins you earn by playing, animated premium skins with gems, the Originals pack, and seasonal skins you can only get during their event. Since version 3.1, <strong>every skin has its own hand-drawn animation</strong> when you tap a cube.</p>
         </header>
         <div class="skins-ui reveal" data-skins>
@@ -794,7 +850,7 @@
                 </div>
                 <div class="reward-col">
                   <p class="reward-head">Every month · from November 2026</p>
-                  <p class="reward-month">The #1 of each mode wins the <b>“King of the month”</b> title, forever, and <b>300 gems</b>. #1 in all 4 modes: the <span class="grad-text">rainbow</span> title and <b>900 gems</b>.</p>
+                  <p class="reward-month">The #1 of each mode wins the <b>“King of the month”</b> title, forever, and <b>300 gems</b>. #1 in all 4 modes: the <span class="grad-text">rainbow</span> title and <b>1,200 gems</b>.</p>
                 </div>
               </div>
             </div>
@@ -812,7 +868,7 @@
         </header>
         <div class="stats-grid" data-stagger>
           <div class="stat"><p class="stat-num"><span data-count="5">5</span></p><p class="stat-label">game modes: Arcade, Rain, Chrono, Fusion and Event</p></div>
-          <div class="stat"><p class="stat-num"><span data-count="150">150</span>+</p><p class="stat-label">skins to unlock, each with its own animation</p></div>
+          <div class="stat"><p class="stat-num"><span data-count="190">190</span>+</p><p class="stat-label">skins to unlock, each with its own animation</p></div>
           <div class="stat"><p class="stat-num"><span data-count="10">10</span></p><p class="stat-label">cubes to merge in Fusion mode, up to the gold cube</p></div>
           <div class="stat"><p class="stat-num"><span data-count="50">50</span></p><p class="stat-label">levels to climb, then Prestige</p></div>
         </div>
@@ -1011,7 +1067,7 @@
   <div class="flash" aria-hidden="true"></div>
   <p class="score-toast" aria-live="polite" hidden></p>
 
-  <script src="/script.js?v=e2e3845f46" defer></script>
+  <script src="/script.js?v=18dd0f2eeb" defer></script>
   <!-- Cloudflare Web Analytics : statistiques de visite anonymes, sans cookie -->
   <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9f14b1678c7b4e2984e21cb5473c0fcd"}'></script>
 </body>
