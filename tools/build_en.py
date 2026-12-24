@@ -92,8 +92,8 @@ ACCUEIL = [
     ("<b>Me contacter</b>", "<b>Contact me</b>"),
     # ---- À propos
     ('<p class="kicker reveal" id="about-title">À propos</p>', '<p class="kicker reveal" id="about-title">About</p>'),
-    ("Je suis Tony, mais tu me connais probablement en tant que Landers2K. J’ai 32&nbsp;ans et je suis créateur de contenu, streamer et développeur de jeux vidéo indépendant.",
-     "I’m Tony, but you probably know me as Landers2K. I’m 32 and I’m a content creator, streamer and indie video game developer."),
+    ("Je suis Tony, mais tu me connais probablement en tant que Landers2K. J’ai 33&nbsp;ans et je suis créateur de contenu, streamer et développeur de jeux vidéo indépendant.",
+     "I’m Tony, but you probably know me as Landers2K. I’m 33 and I’m a content creator, streamer and indie video game developer."),
     ('<b><span data-count="10">10</span>+ ans</b><span>de passion pour le gaming et le streaming</span>',
      '<b><span data-count="10">10</span>+ years</b><span>of passion for gaming and streaming</span>'),
     ("<span>le grand saut&nbsp;: le matériel et les ressources pour passer à la vitesse supérieure</span>",
