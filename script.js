@@ -1817,6 +1817,8 @@ const CONFIG = {
       if (now >= end) {
         state = 'ended';
         label = tr('Terminé', 'Ended');
+        tag = tr('Fini', 'Ended');
+        tab.classList.add('is-ended');
       } else if (now >= start) {
         state = 'live';
         const days = Math.ceil((end - now) / DAY);

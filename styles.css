@@ -2707,6 +2707,7 @@ html:not(.js) .tt-recent { display: none; }
 .pass-tab:hover { translate: 0 -2px; box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--brand) 60%, transparent); }
 .pass-tab[aria-selected="true"] { background: color-mix(in srgb, var(--brand) 18%, var(--c-surface)); box-shadow: inset 0 0 0 1.5px var(--brand), 0 14px 40px -18px var(--brand); color: var(--c-text); }
 .pass-tab .pass-tab-tag { position: absolute; top: -8px; right: 10px; padding: 2px 8px; border-radius: 999px; background: var(--brand); color: #05070d; font-size: 10px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
+.pass-tab.is-ended .pass-tab-tag { background: #8e8e93; }
 .pass-panel {
   position: relative;
   display: grid;
