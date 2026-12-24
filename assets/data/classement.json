@@ -6,7 +6,7 @@
     {
      "name": "Landers2K",
      "score": 23701,
-     "level": 45,
+     "level": 46,
      "prestige": 4
     },
     {
@@ -24,7 +24,7 @@
     {
      "name": "MLDS",
      "score": 15611,
-     "level": 31,
+     "level": 43,
      "prestige": 5
     },
     {
@@ -68,7 +68,7 @@
     {
      "name": "Landers2K",
      "score": 20041,
-     "level": 45,
+     "level": 46,
      "prestige": 4
     },
     {
@@ -96,13 +96,13 @@
     {
      "name": "MLDS",
      "score": 17266,
-     "level": 31,
+     "level": 43,
      "prestige": 5
     },
     {
      "name": "Landers2K",
      "score": 11083,
-     "level": 45,
+     "level": 46,
      "prestige": 4
     },
     {
@@ -126,7 +126,7 @@
     {
      "name": "Manu",
      "score": 8284,
-     "level": 41,
+     "level": 42,
      "prestige": 1
     },
     {
@@ -144,6 +144,12 @@
    ],
    "week": [
     {
+     "name": "MLDS",
+     "score": 11507,
+     "level": 43,
+     "prestige": 5
+    },
+    {
      "name": "Ophé la bg",
      "score": 10504,
      "level": 14,
@@ -152,13 +158,13 @@
     {
      "name": "Manu",
      "score": 8284,
-     "level": 41,
+     "level": 42,
      "prestige": 1
     },
     {
      "name": "Landers2K",
-     "score": 3151,
-     "level": 45,
+     "score": 7606,
+     "level": 46,
      "prestige": 4
     },
     {
@@ -174,13 +180,13 @@
     {
      "name": "Landers2K",
      "score": 5190,
-     "level": 45,
+     "level": 46,
      "prestige": 4
     },
     {
      "name": "MLDS",
      "score": 5184,
-     "level": 31,
+     "level": 43,
      "prestige": 5
     },
     {
@@ -236,7 +242,7 @@
     {
      "name": "Landers2K",
      "score": 4813,
-     "level": 45,
+     "level": 46,
      "prestige": 4
     },
     {
@@ -246,9 +252,15 @@
      "prestige": 4
     },
     {
+     "name": "MLDS",
+     "score": 4507,
+     "level": 43,
+     "prestige": 5
+    },
+    {
      "name": "Manu",
      "score": 4233,
-     "level": 41,
+     "level": 42,
      "prestige": 1
     },
     {
@@ -282,7 +294,7 @@
     {
      "name": "Manu",
      "score": 7904,
-     "level": 41,
+     "level": 42,
      "prestige": 1
     },
     {
@@ -294,7 +306,7 @@
     {
      "name": "Landers2K",
      "score": 3336,
-     "level": 45,
+     "level": 46,
      "prestige": 4
     },
     {
@@ -306,7 +318,7 @@
     {
      "name": "MLDS",
      "score": 2966,
-     "level": 31,
+     "level": 43,
      "prestige": 5
     },
     {
@@ -344,14 +356,20 @@
     {
      "name": "Manu",
      "score": 7865,
-     "level": 41,
+     "level": 42,
      "prestige": 1
     },
     {
      "name": "Landers2K",
      "score": 3237,
-     "level": 45,
+     "level": 46,
      "prestige": 4
+    },
+    {
+     "name": "MLDS",
+     "score": 775,
+     "level": 43,
+     "prestige": 5
     },
     {
      "name": "Gab",
@@ -363,5 +381,5 @@
   }
  },
  "boss": null,
- "updated": "2026-12-24T15:03+01:00"
+ "updated": "2026-12-24T15:33+01:00"
 }
