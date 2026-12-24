@@ -270,6 +270,12 @@
      "prestige": 1
     },
     {
+     "name": "Zzz",
+     "score": 3944,
+     "level": 3,
+     "prestige": 0
+    },
+    {
      "name": "Rahim",
      "score": 2264,
      "level": 2,
@@ -387,5 +393,5 @@
   }
  },
  "boss": null,
- "updated": "2026-12-24T16:03+01:00"
+ "updated": "2026-12-24T20:03+01:00"
 }
