@@ -24,7 +24,7 @@
     {
      "name": "MLDS",
      "score": 15611,
-     "level": 44,
+     "level": 45,
      "prestige": 5
     },
     {
@@ -80,7 +80,7 @@
     {
      "name": "MLDS",
      "score": 1346,
-     "level": 44,
+     "level": 45,
      "prestige": 5
     }
    ]
@@ -102,7 +102,7 @@
     {
      "name": "MLDS",
      "score": 17266,
-     "level": 44,
+     "level": 45,
      "prestige": 5
     },
     {
@@ -152,7 +152,7 @@
     {
      "name": "MLDS",
      "score": 11507,
-     "level": 44,
+     "level": 45,
      "prestige": 5
     },
     {
@@ -192,7 +192,7 @@
     {
      "name": "MLDS",
      "score": 5184,
-     "level": 44,
+     "level": 45,
      "prestige": 5
     },
     {
@@ -260,7 +260,7 @@
     {
      "name": "MLDS",
      "score": 4507,
-     "level": 44,
+     "level": 45,
      "prestige": 5
     },
     {
@@ -330,7 +330,7 @@
     {
      "name": "MLDS",
      "score": 2966,
-     "level": 44,
+     "level": 45,
      "prestige": 5
     },
     {
@@ -380,7 +380,7 @@
     {
      "name": "MLDS",
      "score": 775,
-     "level": 44,
+     "level": 45,
      "prestige": 5
     },
     {
@@ -393,5 +393,5 @@
   }
  },
  "boss": null,
- "updated": "2026-12-24T20:03+01:00"
+ "updated": "2026-12-24T20:33+01:00"
 }
