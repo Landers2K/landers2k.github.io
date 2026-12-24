@@ -2382,5 +2382,27 @@ const CONFIG = {
   const fontsReady = document.fonts ? document.fonts.ready : Promise.resolve();
   Promise.race([fontsReady, new Promise(r => setTimeout(r, 700))]).then(() => requestAnimationFrame(ready));
 
+  /* Lien direct vers une section (ex. /dont-tap-red/#telecharger) : le classement et d'autres
+     blocs grandissent après l'arrivée et décalent la page. On se recale sur la section
+     pendant quelques secondes, et on arrête dès que le visiteur touche à la page. */
+  (() => {
+    const nav = performance.getEntriesByType('navigation')[0];
+    if (location.hash.length < 2 || (nav && nav.type !== 'navigate')) return;
+    const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (!target) return;
+    const align = () => target.scrollIntoView({ behavior: 'instant', block: 'start' });
+    const watcher = new ResizeObserver(align);
+    const gestures = ['wheel', 'touchstart', 'pointerdown', 'keydown', 'hashchange'];
+    const stop = () => {
+      watcher.disconnect();
+      gestures.forEach(g => removeEventListener(g, stop));
+    };
+    gestures.forEach(g => addEventListener(g, stop, { passive: true }));
+    align();
+    watcher.observe(document.body);
+    addEventListener('load', () => setTimeout(stop, 6000), { once: true });
+    setTimeout(stop, 15000);
+  })();
+
   run();
 })();
