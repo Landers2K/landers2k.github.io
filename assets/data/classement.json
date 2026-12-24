@@ -276,6 +276,12 @@
      "prestige": 0
     },
     {
+     "name": "Sofiane-Y256",
+     "score": 3292,
+     "level": 4,
+     "prestige": 0
+    },
+    {
      "name": "Rahim",
      "score": 2264,
      "level": 2,
@@ -378,6 +384,12 @@
      "prestige": 4
     },
     {
+     "name": "Sofiane-Y256",
+     "score": 1466,
+     "level": 4,
+     "prestige": 0
+    },
+    {
      "name": "MLDS",
      "score": 775,
      "level": 7,
@@ -393,5 +405,5 @@
   }
  },
  "boss": null,
- "updated": "2026-12-24T22:33+01:00"
+ "updated": "2026-12-24T23:52+01:00"
 }
