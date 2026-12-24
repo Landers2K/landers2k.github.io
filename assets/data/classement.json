@@ -6,7 +6,7 @@
     {
      "name": "Landers2K",
      "score": 23701,
-     "level": 44,
+     "level": 45,
      "prestige": 4
     },
     {
@@ -66,6 +66,12 @@
    ],
    "week": [
     {
+     "name": "Landers2K",
+     "score": 20041,
+     "level": 45,
+     "prestige": 4
+    },
+    {
      "name": "Ophé la bg",
      "score": 1784,
      "level": 14,
@@ -96,7 +102,7 @@
     {
      "name": "Landers2K",
      "score": 11083,
-     "level": 44,
+     "level": 45,
      "prestige": 4
     },
     {
@@ -152,7 +158,7 @@
     {
      "name": "Landers2K",
      "score": 3151,
-     "level": 44,
+     "level": 45,
      "prestige": 4
     },
     {
@@ -168,7 +174,7 @@
     {
      "name": "Landers2K",
      "score": 5190,
-     "level": 44,
+     "level": 45,
      "prestige": 4
     },
     {
@@ -229,8 +235,8 @@
    "week": [
     {
      "name": "Landers2K",
-     "score": 4572,
-     "level": 44,
+     "score": 4813,
+     "level": 45,
      "prestige": 4
     },
     {
@@ -288,7 +294,7 @@
     {
      "name": "Landers2K",
      "score": 3336,
-     "level": 44,
+     "level": 45,
      "prestige": 4
     },
     {
@@ -344,7 +350,7 @@
     {
      "name": "Landers2K",
      "score": 3237,
-     "level": 44,
+     "level": 45,
      "prestige": 4
     },
     {
@@ -357,5 +363,5 @@
   }
  },
  "boss": null,
- "updated": "2026-12-24T14:03+01:00"
+ "updated": "2026-12-24T15:03+01:00"
 }
