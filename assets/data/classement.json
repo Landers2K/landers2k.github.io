@@ -12,7 +12,7 @@
     {
      "name": "Ophé la bg",
      "score": 18932,
-     "level": 21,
+     "level": 23,
      "prestige": 4
     },
     {
@@ -74,7 +74,7 @@
     {
      "name": "Ophé la bg",
      "score": 1784,
-     "level": 21,
+     "level": 23,
      "prestige": 4
     },
     {
@@ -90,7 +90,7 @@
     {
      "name": "Ophé la bg",
      "score": 20548,
-     "level": 21,
+     "level": 23,
      "prestige": 4
     },
     {
@@ -150,16 +150,16 @@
    ],
    "week": [
     {
+     "name": "Ophé la bg",
+     "score": 13016,
+     "level": 23,
+     "prestige": 4
+    },
+    {
      "name": "MLDS",
      "score": 11507,
      "level": 7,
      "prestige": 6
-    },
-    {
-     "name": "Ophé la bg",
-     "score": 10504,
-     "level": 21,
-     "prestige": 4
     },
     {
      "name": "Manu",
@@ -198,7 +198,7 @@
     {
      "name": "Ophé la bg",
      "score": 5135,
-     "level": 21,
+     "level": 23,
      "prestige": 4
     },
     {
@@ -260,7 +260,7 @@
     {
      "name": "Ophé la bg",
      "score": 4558,
-     "level": 21,
+     "level": 23,
      "prestige": 4
     },
     {
@@ -306,7 +306,7 @@
     {
      "name": "Ophé la bg",
      "score": 12567,
-     "level": 21,
+     "level": 23,
      "prestige": 4
     },
     {
@@ -368,7 +368,7 @@
     {
      "name": "Ophé la bg",
      "score": 12567,
-     "level": 21,
+     "level": 23,
      "prestige": 4
     },
     {
@@ -405,5 +405,5 @@
   }
  },
  "boss": null,
- "updated": "2026-12-24T23:52+01:00"
+ "updated": "2026-12-25T04:05+01:00"
 }
