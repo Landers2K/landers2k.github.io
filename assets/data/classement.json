@@ -12,7 +12,7 @@
     {
      "name": "Ophé la bg",
      "score": 18932,
-     "level": 23,
+     "level": 28,
      "prestige": 4
     },
     {
@@ -24,7 +24,7 @@
     {
      "name": "MLDS",
      "score": 15611,
-     "level": 7,
+     "level": 19,
      "prestige": 6
     },
     {
@@ -74,13 +74,13 @@
     {
      "name": "Ophé la bg",
      "score": 1784,
-     "level": 23,
+     "level": 28,
      "prestige": 4
     },
     {
      "name": "MLDS",
      "score": 1346,
-     "level": 7,
+     "level": 19,
      "prestige": 6
     }
    ]
@@ -90,7 +90,7 @@
     {
      "name": "Ophé la bg",
      "score": 20548,
-     "level": 23,
+     "level": 28,
      "prestige": 4
     },
     {
@@ -102,7 +102,7 @@
     {
      "name": "MLDS",
      "score": 17266,
-     "level": 7,
+     "level": 19,
      "prestige": 6
     },
     {
@@ -132,7 +132,7 @@
     {
      "name": "Manu",
      "score": 8284,
-     "level": 43,
+     "level": 46,
      "prestige": 1
     },
     {
@@ -150,21 +150,21 @@
    ],
    "week": [
     {
-     "name": "Ophé la bg",
-     "score": 13016,
-     "level": 23,
-     "prestige": 4
+     "name": "MLDS",
+     "score": 16002,
+     "level": 19,
+     "prestige": 6
     },
     {
-     "name": "MLDS",
-     "score": 11507,
-     "level": 7,
-     "prestige": 6
+     "name": "Ophé la bg",
+     "score": 13016,
+     "level": 28,
+     "prestige": 4
     },
     {
      "name": "Manu",
      "score": 8284,
-     "level": 43,
+     "level": 46,
      "prestige": 1
     },
     {
@@ -192,13 +192,13 @@
     {
      "name": "MLDS",
      "score": 5184,
-     "level": 7,
+     "level": 19,
      "prestige": 6
     },
     {
      "name": "Ophé la bg",
      "score": 5135,
-     "level": 23,
+     "level": 28,
      "prestige": 4
     },
     {
@@ -248,7 +248,7 @@
     {
      "name": "MLDS",
      "score": 4993,
-     "level": 7,
+     "level": 19,
      "prestige": 6
     },
     {
@@ -260,13 +260,13 @@
     {
      "name": "Ophé la bg",
      "score": 4558,
-     "level": 23,
+     "level": 28,
      "prestige": 4
     },
     {
      "name": "Manu",
      "score": 4233,
-     "level": 43,
+     "level": 46,
      "prestige": 1
     },
     {
@@ -312,13 +312,13 @@
     {
      "name": "Ophé la bg",
      "score": 12567,
-     "level": 23,
+     "level": 28,
      "prestige": 4
     },
     {
      "name": "Manu",
      "score": 7904,
-     "level": 43,
+     "level": 46,
      "prestige": 1
     },
     {
@@ -342,7 +342,7 @@
     {
      "name": "MLDS",
      "score": 2966,
-     "level": 7,
+     "level": 19,
      "prestige": 6
     },
     {
@@ -374,13 +374,13 @@
     {
      "name": "Ophé la bg",
      "score": 12567,
-     "level": 23,
+     "level": 28,
      "prestige": 4
     },
     {
      "name": "Manu",
      "score": 7865,
-     "level": 43,
+     "level": 46,
      "prestige": 1
     },
     {
@@ -398,7 +398,7 @@
     {
      "name": "MLDS",
      "score": 775,
-     "level": 7,
+     "level": 19,
      "prestige": 6
     },
     {
@@ -411,5 +411,5 @@
   }
  },
  "boss": null,
- "updated": "2026-12-25T11:29+01:00"
+ "updated": "2026-12-25T18:44+01:00"
 }
