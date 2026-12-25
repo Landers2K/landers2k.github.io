@@ -288,6 +288,12 @@
      "prestige": 0
     },
     {
+     "name": "emv",
+     "score": 2197,
+     "level": 2,
+     "prestige": 0
+    },
+    {
      "name": "Simay",
      "score": 1666,
      "level": 1,
@@ -405,5 +411,5 @@
   }
  },
  "boss": null,
- "updated": "2026-12-25T04:05+01:00"
+ "updated": "2026-12-25T11:29+01:00"
 }
