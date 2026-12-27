@@ -132,7 +132,7 @@
     {
      "name": "Manu",
      "score": 8284,
-     "level": 46,
+     "level": 47,
      "prestige": 1
     },
     {
@@ -164,7 +164,7 @@
     {
      "name": "Manu",
      "score": 8284,
-     "level": 46,
+     "level": 47,
      "prestige": 1
     },
     {
@@ -172,6 +172,12 @@
      "score": 7606,
      "level": 49,
      "prestige": 4
+    },
+    {
+     "name": "Loïc",
+     "score": 2058,
+     "level": 6,
+     "prestige": 0
     },
     {
      "name": "JOUEUR8923",
@@ -266,13 +272,19 @@
     {
      "name": "Manu",
      "score": 4233,
-     "level": 46,
+     "level": 47,
      "prestige": 1
     },
     {
      "name": "Zzz",
      "score": 3944,
      "level": 3,
+     "prestige": 0
+    },
+    {
+     "name": "Loïc",
+     "score": 3454,
+     "level": 6,
      "prestige": 0
     },
     {
@@ -298,12 +310,6 @@
      "score": 1927,
      "level": 1,
      "prestige": 0
-    },
-    {
-     "name": "Simay",
-     "score": 1666,
-     "level": 1,
-     "prestige": 0
     }
    ]
   },
@@ -318,7 +324,7 @@
     {
      "name": "Manu",
      "score": 10575,
-     "level": 46,
+     "level": 47,
      "prestige": 1
     },
     {
@@ -380,7 +386,7 @@
     {
      "name": "Manu",
      "score": 10575,
-     "level": 46,
+     "level": 47,
      "prestige": 1
     },
     {
@@ -411,5 +417,5 @@
   }
  },
  "boss": null,
- "updated": "2026-12-27T01:45+01:00"
+ "updated": "2026-12-27T15:11+01:00"
 }
