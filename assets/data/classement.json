@@ -1,5 +1,5 @@
 {
- "week": "w2973",
+ "week": "w2974",
  "modes": {
   "arcade": {
    "all": [
@@ -42,7 +42,7 @@
     {
      "name": "Loïc",
      "score": 1584,
-     "level": 37,
+     "level": 40,
      "prestige": 0
     },
     {
@@ -64,32 +64,7 @@
      "prestige": 0
     }
    ],
-   "week": [
-    {
-     "name": "Landers2K",
-     "score": 20041,
-     "level": 49,
-     "prestige": 4
-    },
-    {
-     "name": "Ophé la bg",
-     "score": 1784,
-     "level": 28,
-     "prestige": 4
-    },
-    {
-     "name": "Loïc",
-     "score": 1584,
-     "level": 37,
-     "prestige": 0
-    },
-    {
-     "name": "MLDS",
-     "score": 1346,
-     "level": 19,
-     "prestige": 6
-    }
-   ]
+   "week": []
   },
   "rain": {
    "all": [
@@ -154,44 +129,7 @@
      "prestige": 0
     }
    ],
-   "week": [
-    {
-     "name": "MLDS",
-     "score": 16002,
-     "level": 19,
-     "prestige": 6
-    },
-    {
-     "name": "Ophé la bg",
-     "score": 13016,
-     "level": 28,
-     "prestige": 4
-    },
-    {
-     "name": "Manu",
-     "score": 8284,
-     "level": 47,
-     "prestige": 1
-    },
-    {
-     "name": "Landers2K",
-     "score": 7606,
-     "level": 49,
-     "prestige": 4
-    },
-    {
-     "name": "Loïc",
-     "score": 2058,
-     "level": 37,
-     "prestige": 0
-    },
-    {
-     "name": "JOUEUR8923",
-     "score": 682,
-     "level": 1,
-     "prestige": 0
-    }
-   ]
+   "week": []
   },
   "chrono": {
    "all": [
@@ -256,68 +194,7 @@
      "prestige": 0
     }
    ],
-   "week": [
-    {
-     "name": "MLDS",
-     "score": 4993,
-     "level": 19,
-     "prestige": 6
-    },
-    {
-     "name": "Landers2K",
-     "score": 4813,
-     "level": 49,
-     "prestige": 4
-    },
-    {
-     "name": "Ophé la bg",
-     "score": 4558,
-     "level": 28,
-     "prestige": 4
-    },
-    {
-     "name": "Manu",
-     "score": 4233,
-     "level": 47,
-     "prestige": 1
-    },
-    {
-     "name": "Zzz",
-     "score": 3944,
-     "level": 3,
-     "prestige": 0
-    },
-    {
-     "name": "Loïc",
-     "score": 3546,
-     "level": 37,
-     "prestige": 0
-    },
-    {
-     "name": "Sofiane-Y256",
-     "score": 3292,
-     "level": 4,
-     "prestige": 0
-    },
-    {
-     "name": "Rahim",
-     "score": 2264,
-     "level": 2,
-     "prestige": 0
-    },
-    {
-     "name": "emv",
-     "score": 2197,
-     "level": 2,
-     "prestige": 0
-    },
-    {
-     "name": "JOUEUR3838",
-     "score": 1927,
-     "level": 1,
-     "prestige": 0
-    }
-   ]
+   "week": []
   },
   "fusion": {
    "all": [
@@ -382,52 +259,9 @@
      "prestige": 0
     }
    ],
-   "week": [
-    {
-     "name": "Ophé la bg",
-     "score": 12567,
-     "level": 28,
-     "prestige": 4
-    },
-    {
-     "name": "Manu",
-     "score": 10575,
-     "level": 47,
-     "prestige": 1
-    },
-    {
-     "name": "Landers2K",
-     "score": 3237,
-     "level": 49,
-     "prestige": 4
-    },
-    {
-     "name": "Sofiane-Y256",
-     "score": 1466,
-     "level": 4,
-     "prestige": 0
-    },
-    {
-     "name": "MLDS",
-     "score": 775,
-     "level": 19,
-     "prestige": 6
-    },
-    {
-     "name": "Gab",
-     "score": 31,
-     "level": 1,
-     "prestige": 0
-    },
-    {
-     "name": "Loïc",
-     "score": 15,
-     "level": 37,
-     "prestige": 0
-    }
-   ]
+   "week": []
   }
  },
  "boss": null,
- "updated": "2026-12-27T16:12+01:00"
+ "updated": "2026-12-28T00:12+01:00"
 }
