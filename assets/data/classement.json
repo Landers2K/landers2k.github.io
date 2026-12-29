@@ -70,6 +70,12 @@
      "score": 1344,
      "level": 6,
      "prestige": 0
+    },
+    {
+     "name": "Davut kaan",
+     "score": 196,
+     "level": 37,
+     "prestige": 0
     }
    ]
   },
@@ -120,7 +126,7 @@
     {
      "name": "Manu",
      "score": 8284,
-     "level": 47,
+     "level": 48,
      "prestige": 1
     },
     {
@@ -141,6 +147,18 @@
      "name": "JOUEUR5229",
      "score": 5603,
      "level": 6,
+     "prestige": 0
+    },
+    {
+     "name": "Landers2K",
+     "score": 3092,
+     "level": 49,
+     "prestige": 4
+    },
+    {
+     "name": "Mous",
+     "score": 916,
+     "level": 1,
      "prestige": 0
     }
    ]
@@ -233,8 +251,8 @@
     },
     {
      "name": "Manu",
-     "score": 10575,
-     "level": 47,
+     "score": 11620,
+     "level": 48,
      "prestige": 1
     },
     {
@@ -288,14 +306,26 @@
    ],
    "week": [
     {
+     "name": "Manu",
+     "score": 11620,
+     "level": 48,
+     "prestige": 1
+    },
+    {
      "name": "JOUEUR5229",
      "score": 105,
      "level": 6,
+     "prestige": 0
+    },
+    {
+     "name": "Davut kaan",
+     "score": 44,
+     "level": 37,
      "prestige": 0
     }
    ]
   }
  },
  "boss": null,
- "updated": "2026-12-29T02:52+01:00"
+ "updated": "2026-12-29T18:59+01:00"
 }
