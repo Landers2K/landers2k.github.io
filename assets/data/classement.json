@@ -58,13 +58,20 @@
      "prestige": 0
     },
     {
-     "name": "Fr3doxx",
-     "score": 1320,
-     "level": 15,
+     "name": "JOUEUR5229",
+     "score": 1344,
+     "level": 6,
      "prestige": 0
     }
    ],
-   "week": []
+   "week": [
+    {
+     "name": "JOUEUR5229",
+     "score": 1344,
+     "level": 6,
+     "prestige": 0
+    }
+   ]
   },
   "rain": {
    "all": [
@@ -129,7 +136,14 @@
      "prestige": 0
     }
    ],
-   "week": []
+   "week": [
+    {
+     "name": "JOUEUR5229",
+     "score": 5603,
+     "level": 6,
+     "prestige": 0
+    }
+   ]
   },
   "chrono": {
    "all": [
@@ -194,7 +208,20 @@
      "prestige": 0
     }
    ],
-   "week": []
+   "week": [
+    {
+     "name": "Tomas",
+     "score": 3850,
+     "level": 2,
+     "prestige": 0
+    },
+    {
+     "name": "JOUEUR5229",
+     "score": 2911,
+     "level": 6,
+     "prestige": 0
+    }
+   ]
   },
   "fusion": {
    "all": [
@@ -259,9 +286,16 @@
      "prestige": 0
     }
    ],
-   "week": []
+   "week": [
+    {
+     "name": "JOUEUR5229",
+     "score": 105,
+     "level": 6,
+     "prestige": 0
+    }
+   ]
   }
  },
  "boss": null,
- "updated": "2026-12-28T00:12+01:00"
+ "updated": "2026-12-29T02:52+01:00"
 }
