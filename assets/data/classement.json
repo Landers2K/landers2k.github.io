@@ -72,6 +72,12 @@
      "prestige": 0
     },
     {
+     "name": "Capde",
+     "score": 1014,
+     "level": 6,
+     "prestige": 0
+    },
+    {
      "name": "Davut kaan",
      "score": 196,
      "level": 37,
@@ -126,7 +132,7 @@
     {
      "name": "Manu",
      "score": 8284,
-     "level": 48,
+     "level": 49,
      "prestige": 1
     },
     {
@@ -159,6 +165,12 @@
      "name": "JOUEUR3046",
      "score": 1527,
      "level": 3,
+     "prestige": 0
+    },
+    {
+     "name": "Capde",
+     "score": 1131,
+     "level": 6,
      "prestige": 0
     },
     {
@@ -240,6 +252,12 @@
      "prestige": 0
     },
     {
+     "name": "Capde",
+     "score": 3263,
+     "level": 6,
+     "prestige": 0
+    },
+    {
      "name": "JOUEUR5229",
      "score": 2911,
      "level": 6,
@@ -264,7 +282,7 @@
     {
      "name": "Manu",
      "score": 11620,
-     "level": 48,
+     "level": 49,
      "prestige": 1
     },
     {
@@ -304,15 +322,15 @@
      "prestige": 0
     },
     {
-     "name": "Babulior",
-     "score": 2417,
-     "level": 32,
+     "name": "Capde",
+     "score": 2421,
+     "level": 6,
      "prestige": 0
     },
     {
-     "name": "Yuraka",
-     "score": 2153,
-     "level": 19,
+     "name": "Babulior",
+     "score": 2417,
+     "level": 32,
      "prestige": 0
     }
    ],
@@ -320,8 +338,14 @@
     {
      "name": "Manu",
      "score": 11620,
-     "level": 48,
+     "level": 49,
      "prestige": 1
+    },
+    {
+     "name": "Capde",
+     "score": 2421,
+     "level": 6,
+     "prestige": 0
     },
     {
      "name": "JOUEUR5229",
@@ -339,5 +363,5 @@
   }
  },
  "boss": null,
- "updated": "2026-12-30T07:22+01:00"
+ "updated": "2026-12-30T16:07+01:00"
 }
