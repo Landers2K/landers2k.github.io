@@ -156,6 +156,12 @@
      "prestige": 4
     },
     {
+     "name": "JOUEUR3046",
+     "score": 1527,
+     "level": 3,
+     "prestige": 0
+    },
+    {
      "name": "Mous",
      "score": 916,
      "level": 1,
@@ -237,6 +243,12 @@
      "name": "JOUEUR5229",
      "score": 2911,
      "level": 6,
+     "prestige": 0
+    },
+    {
+     "name": "JOUEUR3046",
+     "score": 2624,
+     "level": 3,
      "prestige": 0
     }
    ]
@@ -327,5 +339,5 @@
   }
  },
  "boss": null,
- "updated": "2026-12-30T00:36+01:00"
+ "updated": "2026-12-30T07:22+01:00"
 }
