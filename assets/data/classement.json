@@ -16,16 +16,16 @@
      "prestige": 4
     },
     {
+     "name": "MLDS",
+     "score": 18812,
+     "level": 31,
+     "prestige": 6
+    },
+    {
      "name": "Taii",
      "score": 16546,
      "level": 20,
      "prestige": 0
-    },
-    {
-     "name": "MLDS",
-     "score": 15611,
-     "level": 25,
-     "prestige": 6
     },
     {
      "name": "bosnawi18",
@@ -66,6 +66,12 @@
    ],
    "week": [
     {
+     "name": "MLDS",
+     "score": 18812,
+     "level": 31,
+     "prestige": 6
+    },
+    {
      "name": "JOUEUR5229",
      "score": 1344,
      "level": 6,
@@ -88,12 +94,6 @@
      "score": 196,
      "level": 37,
      "prestige": 0
-    },
-    {
-     "name": "MLDS",
-     "score": 182,
-     "level": 25,
-     "prestige": 6
     }
    ]
   },
@@ -114,7 +114,7 @@
     {
      "name": "MLDS",
      "score": 17266,
-     "level": 25,
+     "level": 31,
      "prestige": 6
     },
     {
@@ -163,8 +163,8 @@
    "week": [
     {
      "name": "MLDS",
-     "score": 11796,
-     "level": 25,
+     "score": 13608,
+     "level": 31,
      "prestige": 6
     },
     {
@@ -208,16 +208,16 @@
   "chrono": {
    "all": [
     {
+     "name": "MLDS",
+     "score": 6143,
+     "level": 31,
+     "prestige": 6
+    },
+    {
      "name": "Landers2K",
      "score": 5190,
      "level": 6,
      "prestige": 5
-    },
-    {
-     "name": "MLDS",
-     "score": 5184,
-     "level": 25,
-     "prestige": 6
     },
     {
      "name": "Ophé la bg",
@@ -271,8 +271,8 @@
    "week": [
     {
      "name": "MLDS",
-     "score": 4868,
-     "level": 25,
+     "score": 6143,
+     "level": 31,
      "prestige": 6
     },
     {
@@ -342,7 +342,7 @@
     {
      "name": "MLDS",
      "score": 2966,
-     "level": 25,
+     "level": 31,
      "prestige": 6
     },
     {
@@ -405,5 +405,5 @@
   }
  },
  "boss": null,
- "updated": "2026-12-31T22:43+01:00"
+ "updated": "2026-12-31T23:13+01:00"
 }
