@@ -80,7 +80,7 @@
     {
      "name": "Evvie123",
      "score": 204,
-     "level": 6,
+     "level": 7,
      "prestige": 0
     },
     {
@@ -175,8 +175,8 @@
     },
     {
      "name": "Evvie123",
-     "score": 2462,
-     "level": 6,
+     "score": 2670,
+     "level": 7,
      "prestige": 0
     },
     {
@@ -368,7 +368,7 @@
     {
      "name": "Evvie123",
      "score": 1812,
-     "level": 6,
+     "level": 7,
      "prestige": 0
     },
     {
@@ -387,5 +387,5 @@
   }
  },
  "boss": null,
- "updated": "2026-12-31T03:11+01:00"
+ "updated": "2026-12-31T07:12+01:00"
 }
