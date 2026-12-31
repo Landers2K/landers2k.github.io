@@ -24,7 +24,7 @@
     {
      "name": "MLDS",
      "score": 15611,
-     "level": 20,
+     "level": 25,
      "prestige": 6
     },
     {
@@ -88,6 +88,12 @@
      "score": 196,
      "level": 37,
      "prestige": 0
+    },
+    {
+     "name": "MLDS",
+     "score": 182,
+     "level": 25,
+     "prestige": 6
     }
    ]
   },
@@ -108,7 +114,7 @@
     {
      "name": "MLDS",
      "score": 17266,
-     "level": 20,
+     "level": 25,
      "prestige": 6
     },
     {
@@ -155,6 +161,12 @@
     }
    ],
    "week": [
+    {
+     "name": "MLDS",
+     "score": 11796,
+     "level": 25,
+     "prestige": 6
+    },
     {
      "name": "JOUEUR5229",
      "score": 5603,
@@ -204,7 +216,7 @@
     {
      "name": "MLDS",
      "score": 5184,
-     "level": 20,
+     "level": 25,
      "prestige": 6
     },
     {
@@ -260,7 +272,7 @@
     {
      "name": "MLDS",
      "score": 4868,
-     "level": 20,
+     "level": 25,
      "prestige": 6
     },
     {
@@ -330,7 +342,7 @@
     {
      "name": "MLDS",
      "score": 2966,
-     "level": 20,
+     "level": 25,
      "prestige": 6
     },
     {
@@ -393,5 +405,5 @@
   }
  },
  "boss": null,
- "updated": "2026-12-31T22:13+01:00"
+ "updated": "2026-12-31T22:43+01:00"
 }
