@@ -24,7 +24,7 @@
     {
      "name": "MLDS",
      "score": 15611,
-     "level": 19,
+     "level": 20,
      "prestige": 6
     },
     {
@@ -108,7 +108,7 @@
     {
      "name": "MLDS",
      "score": 17266,
-     "level": 19,
+     "level": 20,
      "prestige": 6
     },
     {
@@ -204,7 +204,7 @@
     {
      "name": "MLDS",
      "score": 5184,
-     "level": 19,
+     "level": 20,
      "prestige": 6
     },
     {
@@ -257,6 +257,12 @@
     }
    ],
    "week": [
+    {
+     "name": "MLDS",
+     "score": 4868,
+     "level": 20,
+     "prestige": 6
+    },
     {
      "name": "Tomas",
      "score": 3850,
@@ -324,7 +330,7 @@
     {
      "name": "MLDS",
      "score": 2966,
-     "level": 19,
+     "level": 20,
      "prestige": 6
     },
     {
@@ -387,5 +393,5 @@
   }
  },
  "boss": null,
- "updated": "2026-12-31T07:42+01:00"
+ "updated": "2026-12-31T22:13+01:00"
 }
