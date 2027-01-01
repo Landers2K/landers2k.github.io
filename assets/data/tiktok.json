@@ -3,7 +3,7 @@
   "followers": 6164,
   "likes": 78400,
   "recentVideos": 13,
-  "recentViews": 250554,
+  "recentViews": 250555,
   "bestViews": 96900,
   "latest": {
     "id": "7712871819161685281",
@@ -18,7 +18,7 @@
       "id": "7712871231292198183",
       "url": "https://www.tiktok.com/@landers2k/video/7712871231292198183",
       "description": "J’étais dans un putain de vaisseau spatial 🛸  #Landers2K  #GTAVI  #pourtoiii  #fyp  #GTA6",
-      "plays": 568,
+      "plays": 569,
       "published": "2026-11-27",
       "cover": "assets/img/tiktok/7712871231292198183.webp"
     },
@@ -65,7 +65,7 @@
   ],
   "views": {
     "7712871819161685281": 636,
-    "7712871231292198183": 568,
+    "7712871231292198183": 569,
     "7712870826290400545": 6777,
     "7710481983146691872": 737,
     "7710481652413238561": 754,
@@ -79,5 +79,5 @@
     "7583012184209378582": 96900
   },
   "coverId": "7712871819161685281",
-  "updated": "2027-01-01T14:47:11+00:00"
+  "updated": "2027-01-01T15:17:13+00:00"
 }
