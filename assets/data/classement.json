@@ -12,7 +12,7 @@
     {
      "name": "Ophé la bg",
      "score": 18932,
-     "level": 28,
+     "level": 32,
      "prestige": 4
     },
     {
@@ -80,7 +80,7 @@
     {
      "name": "Capde",
      "score": 1060,
-     "level": 12,
+     "level": 15,
      "prestige": 0
     },
     {
@@ -102,7 +102,7 @@
     {
      "name": "Ophé la bg",
      "score": 20548,
-     "level": 28,
+     "level": 32,
      "prestige": 4
     },
     {
@@ -168,6 +168,12 @@
      "prestige": 6
     },
     {
+     "name": "Ophé la bg",
+     "score": 11977,
+     "level": 32,
+     "prestige": 4
+    },
+    {
      "name": "JOUEUR5229",
      "score": 5603,
      "level": 6,
@@ -182,7 +188,7 @@
     {
      "name": "Capde",
      "score": 2789,
-     "level": 12,
+     "level": 15,
      "prestige": 0
     },
     {
@@ -199,8 +205,8 @@
     },
     {
      "name": "Cap2.L",
-     "score": 928,
-     "level": 2,
+     "score": 1308,
+     "level": 4,
      "prestige": 0
     },
     {
@@ -228,7 +234,7 @@
     {
      "name": "Ophé la bg",
      "score": 5135,
-     "level": 28,
+     "level": 32,
      "prestige": 4
     },
     {
@@ -290,7 +296,7 @@
     {
      "name": "Capde",
      "score": 3263,
-     "level": 12,
+     "level": 15,
      "prestige": 0
     },
     {
@@ -318,7 +324,7 @@
     {
      "name": "Ophé la bg",
      "score": 12567,
-     "level": 28,
+     "level": 32,
      "prestige": 4
     },
     {
@@ -366,7 +372,7 @@
     {
      "name": "Capde",
      "score": 2421,
-     "level": 12,
+     "level": 15,
      "prestige": 0
     },
     {
@@ -386,13 +392,13 @@
     {
      "name": "Ophé la bg",
      "score": 2536,
-     "level": 28,
+     "level": 32,
      "prestige": 4
     },
     {
      "name": "Capde",
      "score": 2421,
-     "level": 12,
+     "level": 15,
      "prestige": 0
     },
     {
@@ -417,5 +423,5 @@
   }
  },
  "boss": null,
- "updated": "2027-01-01T16:17+01:00"
+ "updated": "2027-01-01T16:47+01:00"
 }
