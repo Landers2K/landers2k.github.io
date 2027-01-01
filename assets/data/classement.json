@@ -317,7 +317,7 @@
     },
     {
      "name": "Manu",
-     "score": 11620,
+     "score": 11897,
      "level": 50,
      "prestige": 1
     },
@@ -373,7 +373,7 @@
    "week": [
     {
      "name": "Manu",
-     "score": 11620,
+     "score": 11897,
      "level": 50,
      "prestige": 1
     },
@@ -405,5 +405,5 @@
   }
  },
  "boss": null,
- "updated": "2027-01-01T13:17+01:00"
+ "updated": "2027-01-01T15:17+01:00"
 }
