@@ -891,7 +891,7 @@ const CONFIG = {
         if (!d) return;
         put('tiktok-followers', d.followers);
         put('tiktok-likes', d.likes);
-        put('tiktok-views', d.recentViews);
+        put('tiktok-views', d.totalViews);
         put('tiktok-best', d.bestViews);
       });
     }
@@ -984,6 +984,7 @@ const CONFIG = {
     }
     if (typeof data.followers === 'number') field('followers').textContent = fmt.format(data.followers);
     if (typeof data.likes === 'number') field('likes').textContent = compact.format(data.likes);
+    if (typeof data.totalViews === 'number' && field('views')) field('views').textContent = compact.format(data.totalViews);
 
     // Mes autres vidéos récentes : miniatures hébergées par le site, lien vers TikTok
     const recent = (Array.isArray(data.recent) ? data.recent : []).filter(v => v && /^\d{10,25}$/.test(String(v.id)));

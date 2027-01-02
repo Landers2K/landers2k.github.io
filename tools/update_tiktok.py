@@ -4,6 +4,7 @@ Lit la page publique d'intégration TikTok du compte, repère la vidéo la plus
 récente (les vidéos épinglées, plus anciennes, sont ignorées : l'identifiant
 d'une vidéo TikTok contient sa date de publication), puis écrit :
   - assets/data/tiktok.json      (vidéo, légende, abonnés, j'aime, vues, vidéos récentes)
+  - assets/data/tiktok-vues.json (vues de chaque vidéo, pour le total de toutes les vidéos)
   - assets/img/tiktok-latest.jpg (miniature, hébergée par le site lui-même)
   - assets/img/tiktok/<id>.webp  (miniatures 3:4 des autres vidéos récentes)
 
@@ -37,6 +38,7 @@ except ImportError:
 ACCOUNT = "landers2k"
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA_FILE = ROOT / "assets" / "data" / "tiktok.json"
+TOTAL_FILE = ROOT / "assets" / "data" / "tiktok-vues.json"
 COVER_FILE = ROOT / "assets" / "img" / "tiktok-latest.jpg"
 THUMB_DIR = ROOT / "assets" / "img" / "tiktok"
 RECENT = 6  # vidéos affichées sous le dernier TikTok
@@ -232,6 +234,8 @@ def main() -> int:
 
     # Vues des vidéos de la liste TikTok : les épinglées lues cette fois, plus les WINDOW plus récentes.
     # Celles que TikTok omet cette fois gardent leurs vues du dernier passage.
+    # (et total de toutes les vidéos : voir total_views)
+    total = total_views({v["id"]: v.get("playCount") or 0 for v in videos})
     known = old.get("views") if isinstance(old.get("views"), dict) else {}
     views = {vid: n for vid, n in known.items() if vid.isdigit() and isinstance(n, int)}
     views.update({v["id"]: v.get("playCount") or 0 for v in ordered[:RECENT + 1] + videos})
@@ -246,6 +250,7 @@ def main() -> int:
         "recentVideos": len(views),
         "recentViews": sum(views.values()),
         "bestViews": max(views.values()),
+        "totalViews": total or old.get("totalViews"),
         "latest": {
             "id": video_id,
             "url": f"https://www.tiktok.com/@{ACCOUNT}/video/{video_id}",
@@ -267,6 +272,26 @@ def main() -> int:
     DATA_FILE.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", "utf-8")
     print(f"Dernier TikTok : {video_id} ({data['latest']['published']}).")
     return 0
+
+
+def total_views(seen):
+    """Total des vues de toutes les vidéos du compte.
+
+    Le fichier TOTAL_FILE garde les vues de chaque vidéo (relevées une première fois sur le profil
+    complet le 02/01/2027). Les vidéos que TikTok montre à ce passage y sont mises à jour ou ajoutées ;
+    les autres gardent leur dernier chiffre connu : le total est donc un minimum.
+    """
+    try:
+        known = json.loads(TOTAL_FILE.read_text("utf-8"))
+    except (OSError, ValueError):
+        return None  # sans le relevé complet, le total serait faux : on garde l'ancien
+    new = dict(known)
+    for vid, n in seen.items():
+        new[vid] = max(n, known.get(vid, 0))
+    if new != known:
+        new = {vid: new[vid] for vid in sorted(new, key=int, reverse=True)}
+        TOTAL_FILE.write_text(json.dumps(new, indent=0) + "\n", "utf-8")
+    return sum(new.values())
 
 
 def classement():
